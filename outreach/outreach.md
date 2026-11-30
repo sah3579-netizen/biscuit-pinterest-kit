@@ -19,10 +19,10 @@
 
 | # | 계정 | 팔로워 | 학년/지역 | 최근 게시 | 연락 방법 | 보낸 날 | 답장 | 선물 보냄 | 게시 |
 |---|------|--------|-----------|-----------|-----------|---------|------|-----------|------|
-| 1 | @misskindinkindergarten | 6,420 | Kindergarten / Nebraska | 2026-11-23 | DM (bio: linktr.ee, 'collabs' 하이라이트) |  |  |  |  |
-| 2 | @misscalistaho | 1,276 | Kindergarten / Southern California | 2026-11-25 | DM (Target 등 브랜드 협업 이력) |  |  |  |  |
-| 3 | @thepinkkinderteacher | 4,858 | Kindergarten / Colorado | 2026-11-16 | DM (Amythe·Jackson 러그 협찬 이력) |  |  |  |  |
-| 4 | @teacherbutextra | 3,646 | Kindergarten / Miami, FL | 2026-11-21 | DM (BooooomJackson 러그 #gifted 게시) |  |  |  |  |
+| 1 | @misskindinkindergarten | 6,420 | Kindergarten / Nebraska | 2026-11-23 | DM (bio: linktr.ee, 'collabs' 하이라이트) | 2026-11-30 |  |  |  |
+| 2 | @misscalistaho | 1,276 | Kindergarten / Southern California | 2026-11-25 | DM (Target 등 브랜드 협업 이력) | 2026-11-30 |  |  |  |
+| 3 | @thepinkkinderteacher | 4,858 | Kindergarten / Colorado | 2026-11-16 | DM (Amythe·Jackson 러그 협찬 이력) | 2026-11-30 |  |  |  |
+| 4 | @teacherbutextra | 3,646 | Kindergarten / Miami, FL | 2026-11-21 | DM (BooooomJackson 러그 #gifted 게시) | 2026-11-30 |  |  |  |
 | 5 | @heyitsmrsboyd | 6,009 | Kindergarten / Arizona | 2026-11-28 | 이메일 heyitsmrsboyd@gmail.com |  |  |  |  |
 | 6 | @the_kindergarten_chronicles | 9,261 | Kindergarten / Florida | 2026-11-29 | DM (Kindergarten Crate 협업) |  |  |  |  |
 | 7 | @learn_with_mrs_coppinger | 6,918 | Pre-K / 미국 | 2026-11-28 | 이메일 palaghianusimona@gmail.com |  |  |  |  |
@@ -34,4 +34,11 @@
 | 13 | @muscle.and.magic | 1,864 | 1st grade / 미국 | 2026-11-20 | DM (QBall #gifted 협찬) |  |  |  |  |
 | 14 | @firstieland | 6,148 | 1st grade / Cleveland, OH | 2026-11-29 | DM (TPT·팟캐스트 홍보 비중 높음) |  |  |  |  |
 | 15 | @shipshapeelementary | 7,397 | 1st grade / 미국 | 2026-11-2x (Christmas 카운트다운 '이번 주') | DM (TPT 상품 홍보 위주) |  |  |  |  |
+
+## DM 발송 기록
+
+- 2026-11-30 22:45~22:49 (KST) · 보낸 계정 `@biscuitfriendslearn` · 승인된 선물 제안 문구 그대로, 계정당 몇 초 간격으로 1통씩
+  - 1 @misskindinkindergarten 22:45 / 2 @misscalistaho 22:46 / 3 @thepinkkinderteacher 22:48 / 4 @teacherbutextra 22:49
+- 4명 모두 DM 가능했음. 4번은 프로필에 '메시지 보내기' 버튼 없이 우측 상단 ⋯ 메뉴 안에 있어서 그쪽으로 보냈고, DM 차단·인스타 제한 메시지는 없었음.
+- 답장이 오면 이메일 주소를 받아 PDF 링크 전송 → '답장/선물 보냄' 칸을 채운다. 답이 없으면 1주 뒤 한 번만 다시 묻고 끝.
 
