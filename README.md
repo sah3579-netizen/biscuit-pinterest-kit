@@ -26,3 +26,8 @@ Titles, descriptions and board info for each pin: **pins.txt**
 - **PICKLE_PROMPT.md** — 피클에게 보낼 프롬프트
 - **mailbox/to_pickle.md** — Claude → 피클 지시 (번호순)
 - **mailbox/from_pickle.md** — 피클 → Claude 보고
+
+## 무료 샘플 · 인스타그램
+- **free/Biscuit_Math_Mystery_FREE_Sample.pdf** — 무료 샘플(6쪽). Etsy 20센트 버전: https://www.etsy.com/listing/4628875752
+- **instagram/instagram.txt** — 인스타 프로필·16일 게시 일정·캡션·해시태그
+- **instagram/posts/** — 사진 게시물 8장 (1080×1350) · **instagram/reels/** — 릴스 영상 8개 (1080×1080)
