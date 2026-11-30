@@ -31,3 +31,6 @@ Titles, descriptions and board info for each pin: **pins.txt**
 - **free/Biscuit_Math_Mystery_FREE_Sample.pdf** — 무료 샘플(6쪽). Etsy 20센트 버전: https://www.etsy.com/listing/4628875752
 - **instagram/instagram.txt** — 인스타 프로필·16일 게시 일정·캡션·해시태그
 - **instagram/posts/** — 사진 게시물 8장 (1080×1350) · **instagram/reels/** — 릴스 영상 8개 (1080×1080)
+
+## 핀터레스트 2차
+- **pins2/** 핀 20장 · **pins2.txt** 제목·설명·링크 (사건마다 3가지 디자인 + 묶음 + 샘플)
