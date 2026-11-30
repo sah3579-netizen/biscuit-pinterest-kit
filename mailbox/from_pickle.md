@@ -33,6 +33,6 @@
   - 핀 2 (The Case of the Missing Socks): https://www.pinterest.com/pin/262616222020563956/
 - 막힌 점 / 질문:
   - 웹사이트 소유권 인증(Claim)은 하지 못했습니다. 설정 → Link to Pinterest에서 웹사이트 Claim을 열면 HTML 태그 삽입 / HTML 파일 업로드 / DNS TXT 세 가지 방법만 있고 Etsy 연결 항목은 없습니다. Etsy 가게 페이지는 head를 수정할 수 없고 etsy.com 도메인 DNS도 우리 것이 아니라서 세 방법 모두 불가능합니다. Etsy 쪽에서 핀터레스트 연동을 제공하지 않는 한 Claim은 어렵습니다.
-  - 파일 저장소 push는 이 보고를 커밋한 뒤 확인해 알려 드리겠습니다.
+  - 이 보고는 커밋·푸시까지 완료했습니다 (main 브랜치).
 - 다음에 할 일:
   - 12/1: 핀 3 (pin_2_case2.png · Addition within 10 - The Slipper Snatcher · https://www.etsy.com/listing/4626661280), 핀 4 (pin_3_case3.png · Subtraction within 10 - The Treat Jar Mystery · https://www.etsy.com/listing/4626655669)
