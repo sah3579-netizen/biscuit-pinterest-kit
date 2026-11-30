@@ -37,3 +37,6 @@ Titles, descriptions and board info for each pin: **pins.txt**
 
 ## 교사 선물 홍보
 - **outreach/outreach.md** 대상 기준·규칙·후보 표 (피클 조사, DM은 사용자)
+
+## 유튜브
+- **youtube/youtube.txt** 채널 정보·쇼츠 8개 제목/설명 · **youtube/** 쇼츠 영상(1080×1920)과 배너
