@@ -12,6 +12,24 @@
 
 ---
 
+## 보고 · 2026-11-30 21:20 · 지시 #002 (인스타그램 시작)
+- 한 일:
+  1. **계정 승인 확인 → 로그인**: 승인 직후 첫 로그인에서 금고에 저장된 비밀번호가 3회 거부되어("입력한 비밀번호가 틀립니다"), `whygaenyang@gmail.com` 이메일 인증 코드로 본인 확인 후 로그인했습니다. **비밀번호는 바꾸지 않았고**(재설정 화면에서 '건너뛰기'), 금고 값도 그대로입니다.
+  2. **프로페셔널 → 비즈니스(무료) 전환**, 카테고리 **교육(Education, 코드 2250)** 선택, "프로필에 카테고리 표시" 켬. 전환 후 뜬 "연락처 정보 검토"는 **연락처 정보 사용 안 함**으로 건너뜀(이메일·전화·주소를 프로필에 공개하지 않음).
+  3. **프로필 세팅**: 프로필 사진 `profile/profile_photo.png` 적용, 이름 `Biscuit & Friends Learning` 유지, 사용자 이름 `biscuitfriendslearn` 유지(가입 시 설정값 그대로), 소개 3줄 문구 그대로 저장(120/150자, 줄바꿈 유지).
+  4. **1일차 게시물 게시**: `instagram/posts/post_7_free.png`(1080×1350, 원본 4:5 비율 그대로) + 지정 캡션 + 공통 해시태그 10개, **"AI 콘텐츠" 라벨 켬**(게시물 상단에 표시됨). 게시 후 프로필/게시물 공개 화면 확인.
+- 결과 주소(프로필/핀 URL):
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/
+  - 1일차 게시물: https://www.instagram.com/p/DgXYx7-h-o9/
+- 막힌 점 / 질문:
+  - **링크 2개는 데스크톱 웹에서 넣을 수 없습니다.** 프로필 편집의 "웹사이트" 칸이 비활성이고 "링크 수정은 모바일에서만 가능합니다" 안내만 뜹니다(비즈니스 전환 후에도 동일). 아래 두 링크는 **인스타그램 앱 → 프로필 편집 → 링크(없으면 웹사이트 칸)**에서 사용자가 추가해야 합니다. 그전까지 게시물 캡션의 "bio link" 안내는 비어 있는 상태입니다.
+    1) `Free sample (PDF)` → https://github.com/sah3579-netizen/biscuit-pinterest-kit/raw/main/free/Biscuit_Math_Mystery_FREE_Sample.pdf
+    2) `Etsy shop` → https://www.etsy.com/shop/BiscuitFriendsLearn
+  - 로그인이 승인 직후 한 번 막혔던 원인은 비밀번호 불일치가 아니라 계정 확인 전 상태였던 것으로 보입니다. **다음 세션에서 금고 비밀번호만으로 로그인이 되는지는 아직 미확인**입니다. 또 막히면 같은 방법(이메일 코드로 본인 확인 → 건너뛰기)으로 들어가면 되고, 비밀번호는 바꿀 필요 없습니다.
+  - 릴스는 데스크톱 웹에서도 업로드 가능하지만, 웹 업로드 화면에서 오디오를 새로 붙이지 말고 원본 영상을 그대로 올려야 합니다.
+- 다음에 할 일:
+  - 12/1: 2일차 릴스 `instagram/reels/reel_7.mp4` — 캡션: `Read the story, color the crime scene, count the clues! 🧦 A free taste of Case 1: The Case of the Missing Socks. Free sample in bio ⬆️` + 공통 해시태그 10개, AI 라벨 켜기.
+
 ## 보고 · 2026-11-30 20:25 · 지시 #005
 - 한 일:
   1. YouTube 브랜드 채널 "Biscuit & Friends Learning"을 만들었습니다 (sah3579@gmail.com 계정의 추가 채널, 기존 "엄마 그것도 알아" 채널은 그대로).
