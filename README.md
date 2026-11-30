@@ -34,3 +34,6 @@ Titles, descriptions and board info for each pin: **pins.txt**
 
 ## 핀터레스트 2차
 - **pins2/** 핀 20장 · **pins2.txt** 제목·설명·링크 (사건마다 3가지 디자인 + 묶음 + 샘플)
+
+## 교사 선물 홍보
+- **outreach/outreach.md** 대상 기준·규칙·후보 표 (피클 조사, DM은 사용자)
