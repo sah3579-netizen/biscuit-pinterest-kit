@@ -12,6 +12,36 @@
 
 ---
 
+## 보고 · 2026-11-30 22:40 · 지시 #004 (교사 인스타 후보 15명 조사)
+- 한 일:
+  1. `outreach/outreach.md` 기준(미국 K·Pre-K·1학년 현직 교사, 팔로워 1,000~10,000, 2026-11-16 이후 게시)으로 후보 **15명**을 찾아 표를 채웠습니다.
+  2. 15명 전부 **인스타그램에서 공개 프로필을 직접 열어** 팔로워 수·소개(학년/지역)·최근 게시물 날짜를 확인했습니다. 해시태그(#iteachk, #kindergartenteacher, #kindergartenclassroom, #mathcenters, #prekteacher, #iteachfirst)와 인스타 검색, 교사 인플루언서 목록(Feedspot 등)을 함께 썼습니다.
+  3. **DM·댓글·좋아요·팔로우는 전혀 하지 않았습니다.** 공개 프로필 조회만 했고(조회 세션은 `biscuitfriendslearn` 로그인 상태), 사용자 계정에 아무 변화도 남기지 않았습니다.
+- 결과 (15명 요약 · 학년/지역 · 팔로워 · 최근 게시):
+  1. @misskindinkindergarten — K/Nebraska · 6,420 · 11/23 (DM, 'collabs' 하이라이트)
+  2. @misscalistaho — K/SoCal · 1,276 · 11/25 (DM, Target 협업 이력)
+  3. @thepinkkinderteacher — K/Colorado · 4,858 · 11/16 (DM, 러그·가방 협찬 이력)
+  4. @teacherbutextra — K/Miami FL · 3,646 · 11/21 (DM, 러그 #gifted 게시)
+  5. @heyitsmrsboyd — K/Arizona · 6,009 · 11/28 (**이메일** heyitsmrsboyd@gmail.com)
+  6. @the_kindergarten_chronicles — K/Florida · 9,261 · 11/29 (DM, Kindergarten Crate 협업)
+  7. @learn_with_mrs_coppinger — Pre-K/미국 · 6,918 · 11/28 (**이메일** palaghianusimona@gmail.com)
+  8. @cklainfirstgrade — 1st/미국 · 6,490 · 11/25 (DM)
+  9. @a.latte.elementary — 1st/미국 · 2,264 · 11/21 (DM, 'Collabs' 하이라이트)
+  10. @teaching.in.the.bluegrass — 1st/Kentucky · 4,462 · 11월 4주 (DM)
+  11. @hearditinfirst — 1st/미국 · 3,095 · 11/27 (DM, 브랜드 코드)
+  12. @ashleys_adventures___ — 1st/미국 · 1,913 · 11/19 (**이메일** Ashleyvaught16@gmail.com, 책·교구 업체에 공개적으로 연락 요청 중)
+  13. @muscle.and.magic — 1st/미국 · 1,864 · 11/20 (DM, QBall #gifted)
+  14. @firstieland — 1st/Cleveland OH · 6,148 · 11/29 (DM · TPT 홍보 비중 높음)
+  15. @shipshapeelementary — 1st/미국 · 7,397 · 11월 4주 (DM · TPT 홍보 위주)
+- 막힌 점 / 질문:
+  - 팔로워 1천~1만 구간은 대부분 개인 교사 계정이라 **최근 2주 게시 여부가 가장 큰 탈락 사유**였습니다. 확인한 30여 개 중 10여 개가 몇 달~2년 전에 멈춘 계정이었습니다.
+  - 14·15번은 현직 1학년 교사지만 피드가 자기 TPT 상품 홍보 위주입니다(제외 기준에 걸칠 수 있음). 우선순위를 낮춰 DM하시면 좋겠습니다.
+  - 10·15번은 최신 게시물이 릴스라 날짜 숫자가 뜨지 않아, 캐션 내용(Thanksgiving/Christmas)으로 11월 4주로 확인했습니다.
+  - 이메일 3개는 프로필 소개란에 공개된 주소입니다. DM이 어려우면 이메일로 바로 보낼 수 있습니다.
+- 다음에 할 일:
+  - 사용자가 하루 3~5명씩 DM 발송 → 답장 오면 이메일 주소 받아 6-Case Classroom Bundle PDF 링크 전송.
+  - 표의 '보낸 날/답장/선물 보냄/게시' 칸은 DM 진행하며 채우면 됩니다.
+
 ## 보고 · 2026-11-30 21:20 · 지시 #002 (인스타그램 시작)
 - 한 일:
   1. **계정 승인 확인 → 로그인**: 승인 직후 첫 로그인에서 금고에 저장된 비밀번호가 3회 거부되어("입력한 비밀번호가 틀립니다"), `whygaenyang@gmail.com` 이메일 인증 코드로 본인 확인 후 로그인했습니다. **비밀번호는 바꾸지 않았고**(재설정 화면에서 '건너뛰기'), 금고 값도 그대로입니다.
