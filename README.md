@@ -20,3 +20,9 @@ Titles, descriptions and board info for each pin: **pins.txt**
 1. 핀터레스트 비즈니스 계정 "Biscuit & Friends Learning" 만들기 (웹사이트: Etsy 가게 주소). 비밀번호·인증은 사용자가 직접.
 2. 보드 "Kindergarten Math Printables" 만들기.
 3. pins.txt 순서대로 이미지·제목·설명·링크를 넣어 핀 게시. 하루 1~2개씩.
+
+## 프로필 · 피클 · 우편함
+- **profile/** — 프로필 입력값(profile.txt), 프로필 사진, 커버 이미지
+- **PICKLE_PROMPT.md** — 피클에게 보낼 프롬프트
+- **mailbox/to_pickle.md** — Claude → 피클 지시 (번호순)
+- **mailbox/from_pickle.md** — 피클 → Claude 보고

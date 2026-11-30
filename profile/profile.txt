@@ -1,0 +1,29 @@
+Pinterest 프로필 입력값
+======================
+
+계정 유형: 비즈니스 (무료)
+표시 이름 (Name): Biscuit & Friends Learning
+사용자 이름 (Username): biscuitfriendslearn
+  - 이미 있으면: biscuitfriendslearning → biscuitandfriendslearn 순서로 시도
+웹사이트 (Website): https://www.etsy.com/shop/BiscuitFriendsLearn
+국가/지역: 대한민국 (South Korea)
+언어: English (핀 문구가 영어라 영어권 사용자에게 노출되도록)
+비즈니스 유형/카테고리: Education (교육) — 없으면 "Shopping/Retail" 또는 "Other"
+비즈니스 목표 질문: "Drive traffic to my website / Sell more products" 선택
+광고 집행 여부 질문: "Not sure yet" 또는 "No" (광고비 결제는 하지 않음)
+
+프로필 사진: profile/profile_photo.png
+커버 이미지: profile/cover_1920x1080.png
+
+소개 (About, 500자 이내 — 아래 그대로 복사)
+---
+Story-based math printables for Pre-K, kindergarten and 1st grade. Join Biscuit the dachshund detective: he hides things, leaves riddles, and kids solve real math clues to crack the secret code. Counting, addition, subtraction, shapes, make 10 and teen numbers. 3 levels in every case, answer keys included. Made by an elementary school teacher for classrooms and homeschool.
+---
+
+보드
+- 이름: Kindergarten Math Printables
+- 설명: Printable kindergarten math detective worksheets with Biscuit the dachshund. Counting, addition, subtraction, shapes, make 10 and teen numbers.
+- 공개(Secret 아님)
+
+웹사이트 소유권 인증(Claim)
+- Etsy 가게는 "Claim"을 지원하는 경우가 있음(설정 → 계정 소유권 표시 → Etsy). 버튼이 보이면 연결 시도, 안 되면 건너뛰기.
