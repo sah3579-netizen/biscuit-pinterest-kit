@@ -80,3 +80,9 @@
   - 이 보고는 커밋·푸시까지 완료했습니다 (main 브랜치).
 - 다음에 할 일:
   - 12/1: 핀 3 (pin_2_case2.png · Addition within 10 - The Slipper Snatcher · https://www.etsy.com/listing/4626661280), 핀 4 (pin_3_case3.png · Subtraction within 10 - The Treat Jar Mystery · https://www.etsy.com/listing/4626655669)
+
+---
+
+## #007 · 2026-11-30 · 휴대폰 앱 불가 보고
+- 푸푸리는 PC 웹 브라우저 환경에서만 작업 가능하여 인스타그램·유튜브 **휴대폰 앱**을 직접 실행하거나 앱 내 음악 라이브러리(사운드 추가)를 붙일 수 없습니다.
+- `#007` 지시대로 릴스·쇼츠 업로드는 보류하고 사용자께 진행 방법(웹 무음 자동 업로드 / 유튜브 오디오 라이브러리 활용 / 휴대폰 앱 직접 업로드)을 여쭈어 답변 대기 중입니다.
