@@ -24,6 +24,7 @@
      - 제목: Meet Biscuit, the Math Detective! 🐶🔍 #shorts
      - 설명: 지정 문구 + 공통 해시태그 5개 그대로
      - 아동용: 아니요 / "변경되었거나 합성된 콘텐츠" AI 표시: 예 (영상에 "AI로 생성된 콘텐츠" 라벨 표시 확인)
+     - 카테고리: 기본값이던 "인물/블로그"를 "교육"으로 바꿨습니다 (수학 학습 채널이라 검색·추천에 유리. 되돌리려면 세부정보 → 고급 설정 → 카테고리)
      - 길이 0:08, 공개 상태 '공개', 게시일 2026. 11. 30.
   3. 설명란 링크를 보완하려고 채널 계정으로 댓글 1개를 남겼습니다: "Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍"
 - 결과 주소(프로필/핀 URL):
