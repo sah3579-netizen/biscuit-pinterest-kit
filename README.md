@@ -1,0 +1,22 @@
+# Biscuit & Friends Learning – Pinterest kit
+
+Pinterest pin images (1000×1500) and copy for the Etsy shop
+https://www.etsy.com/shop/BiscuitFriendsLearn
+
+## Files
+| File | Pin | Etsy listing |
+| --- | --- | --- |
+| pins/pin_0_bundle.png | Math Mystery Bundle (6 cases) | https://www.etsy.com/listing/4626670916 |
+| pins/pin_1_case1.png | Case 1 · Counting 1-10 | https://www.etsy.com/listing/4626658982 |
+| pins/pin_2_case2.png | Case 2 · Addition within 10 | https://www.etsy.com/listing/4626661280 |
+| pins/pin_3_case3.png | Case 3 · Subtraction within 10 | https://www.etsy.com/listing/4626655669 |
+| pins/pin_4_case4.png | Case 4 · 2D Shapes | https://www.etsy.com/listing/4626667022 |
+| pins/pin_5_case5.png | Case 5 · Make 10 | https://www.etsy.com/listing/4626658501 |
+| pins/pin_6_case6.png | Case 6 · Teen Numbers 11-19 | https://www.etsy.com/listing/4626669244 |
+
+Titles, descriptions and board info for each pin: **pins.txt**
+
+## 피클에게 맡길 일
+1. 핀터레스트 비즈니스 계정 "Biscuit & Friends Learning" 만들기 (웹사이트: Etsy 가게 주소). 비밀번호·인증은 사용자가 직접.
+2. 보드 "Kindergarten Math Printables" 만들기.
+3. pins.txt 순서대로 이미지·제목·설명·링크를 넣어 핀 게시. 하루 1~2개씩.
