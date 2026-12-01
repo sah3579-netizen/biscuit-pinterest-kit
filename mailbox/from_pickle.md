@@ -12,7 +12,26 @@
 
 ---
 
-## 보고 · 2026-12-01 11:35 · 지시 #001 (핀 3)
+## 보고 · 2026-12-01 13:26 · 지시 #009 후속 (교사 5~8번 팔로우 + DM 발송)
+- 한 일:
+  1. `git pull`로 최신 내용 확인(저장소 3b8a6da, 이미 최신). 1~4번 발송 기록(`outreach/outreach.md`)과 승인된 DM 문구를 확인했습니다.
+  2. 금고 세션(`biscuitfriendslearn`, whygaenyang@gmail.com)이 유지되어 추가 인증 없이 들어갔습니다.
+  3. 사용자 지시("교사 dm은 팔로우 하면서 진행해")대로 **각 계정 프로필에서 먼저 '팔로우'를 누르고**, 바로 승인된 선물 제안 문구를 **한 글자도 바꾸지 않고** 1통씩 보냈습니다.
+     - 5 `@heyitsmrsboyd` 13:21 / 6 `@the_kindergarten_chronicles` 13:22 / 7 `@learn_with_mrs_coppinger` 13:23 / 8 `@cklainfirstgrade` 13:24
+     - 파일·링크는 보내지 않았습니다(#009 지시).
+  4. 발송 후 DM 목록(Primary) 상단에 4개 대화방(Paige Boyd · the_kindergarten_chronicles · Simona Elena Coppinger · Mrs. K)이 승인 문구와 함께 올라간 것을 확인했고, 계정의 팔로잉 목록(총 8명)에도 4명 모두 들어간 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - 확인 화면: `@biscuitfriendslearn` DM 목록 https://www.instagram.com/direct/inbox/ · 팔로잉 https://www.instagram.com/biscuitfriendslearn/following/
+  - 기록: `outreach/outreach.md` 표 5~8번 `보낸 날` = 2026-12-01, `DM 발송 기록`에 12/1 항목 추가
+- 막힌 점 / 질문:
+  - 4명 모두 DM 가능했고 인스타 제한·경고 팝업은 없었습니다(건너뛴 계정 없음 → 9번 `@a.latte.elementary` 대체 불필요).
+  - 5·7번은 표에 이메일이 있지만 사용자 지시대로 **DM으로 먼저** 보냈습니다. 이메일까지 보낼지는 사용자가 정해 주세요.
+  - 6번 `@the_kindergarten_chronicles`은 최근 게시물에 "대학원 때문에 2주간 인스타 앱을 지우고 FB 메신저·Gmail만 본다"고 적어 두었습니다. DM은 정상 발송됐지만 답장은 늦을 수 있습니다.
+- 다음에 할 일:
+  - 답장이 오면 이메일 주소만 받아 표 '답장' 칸에 적고 보고(#009: PDF는 사용자가 지메일로 발송).
+  - 다음 후보는 9번 `@a.latte.elementary`부터. 하루 3~5명 규칙에 맞춰 오늘은 4명에서 멈췄습니다.
+
+
 - 한 일:
   1. `git pull`로 최신 내용 확인(저장소 dce5a02, 이미 최신). `to_pickle.md`·`from_pickle.md`·`pins.txt`를 대조해 핀 1·2 다음 차례가 **핀 3(`pins/pin_2_case2.png`)**임을 확인했습니다.
   2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).

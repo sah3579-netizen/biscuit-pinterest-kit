@@ -23,10 +23,10 @@
 | 2 | @misscalistaho | 1,276 | Kindergarten / Southern California | 2026-11-25 | DM (Target 등 브랜드 협업 이력) | 2026-11-30 |  |  |  |
 | 3 | @thepinkkinderteacher | 4,858 | Kindergarten / Colorado | 2026-11-16 | DM (Amythe·Jackson 러그 협찬 이력) | 2026-11-30 |  |  |  |
 | 4 | @teacherbutextra | 3,646 | Kindergarten / Miami, FL | 2026-11-21 | DM (BooooomJackson 러그 #gifted 게시) | 2026-11-30 |  |  |  |
-| 5 | @heyitsmrsboyd | 6,009 | Kindergarten / Arizona | 2026-11-28 | 이메일 heyitsmrsboyd@gmail.com |  |  |  |  |
-| 6 | @the_kindergarten_chronicles | 9,261 | Kindergarten / Florida | 2026-11-29 | DM (Kindergarten Crate 협업) |  |  |  |  |
-| 7 | @learn_with_mrs_coppinger | 6,918 | Pre-K / 미국 | 2026-11-28 | 이메일 palaghianusimona@gmail.com |  |  |  |  |
-| 8 | @cklainfirstgrade | 6,490 | 1st grade / 미국 | 2026-11-25 | DM (bio: linktr.ee) |  |  |  |  |
+| 5 | @heyitsmrsboyd | 6,009 | Kindergarten / Arizona | 2026-11-28 | 이메일 heyitsmrsboyd@gmail.com · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
+| 6 | @the_kindergarten_chronicles | 9,261 | Kindergarten / Florida | 2026-11-29 | DM (Kindergarten Crate 협업) | 2026-12-01 |  |  |  |
+| 7 | @learn_with_mrs_coppinger | 6,918 | Pre-K / 미국 | 2026-11-28 | 이메일 palaghianusimona@gmail.com · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
+| 8 | @cklainfirstgrade | 6,490 | 1st grade / 미국 | 2026-11-25 | DM (bio: linktr.ee) | 2026-12-01 |  |  |  |
 | 9 | @a.latte.elementary | 2,264 | 1st grade / 미국 | 2026-11-21 | DM (bio: linktr.ee, 'Collabs' 하이라이트) |  |  |  |  |
 | 10 | @teaching.in.the.bluegrass | 4,462 | 1st grade / Kentucky | 2026-11-2x (Thanksgiving 주간) | DM (BooooomJackson 러그 코드) |  |  |  |  |
 | 11 | @hearditinfirst | 3,095 | 1st grade / 미국 | 2026-11-27 | DM (threebirdnest 등 브랜드 코드) |  |  |  |  |
@@ -41,4 +41,10 @@
   - 1 @misskindinkindergarten 22:45 / 2 @misscalistaho 22:46 / 3 @thepinkkinderteacher 22:48 / 4 @teacherbutextra 22:49
 - 4명 모두 DM 가능했음. 4번은 프로필에 '메시지 보내기' 버튼 없이 우측 상단 ⋯ 메뉴 안에 있어서 그쪽으로 보냈고, DM 차단·인스타 제한 메시지는 없었음.
 - 답장이 오면 이메일 주소를 받아 PDF 링크 전송 → '답장/선물 보냄' 칸을 채운다. 답이 없으면 1주 뒤 한 번만 다시 묻고 끝.
+- **2026-12-01 13:21~13:24 (KST) · 5~8번 팔로우 + DM 4통** (사용자 지시 "교사 dm은 팔로우 하면서 진행해") · 보낸 계정 `@biscuitfriendslearn`
+  - 각 계정 프로필에서 '팔로우'를 누른 뒤(버튼이 '팔로잉'으로 바뀐 것 확인) 승인된 선물 제안 문구를 그대로 1통씩 발송. 파일·링크는 보내지 않음.
+  - 5 @heyitsmrsboyd 13:21 · 6 @the_kindergarten_chronicles 13:22 · 7 @learn_with_mrs_coppinger 13:23 · 8 @cklainfirstgrade 13:24
+  - 발송 후 DM 목록(Primary)에서 4개 대화방에 문구가 그대로 올라간 것을 확인. 팔로잉 목록(총 8명)에도 4명 모두 포함 확인. 4명 모두 DM 가능했고 인스타 제한·경고는 없었음.
+  - 5·7번은 표에 이메일이 있어도 사용자 지시대로 DM으로 먼저 접촉함(이메일 발송은 사용자 결정).
+  - 참고: 6번은 최근 게시물에 "대학원 때문에 2주간 인스타 앱을 지우고 FB 메신저·Gmail만 본다"고 적어 두어 답장이 늦을 수 있음.
 
