@@ -40,3 +40,6 @@ Titles, descriptions and board info for each pin: **pins.txt**
 
 ## 유튜브
 - **youtube/youtube.txt** 채널 정보·쇼츠 8개 제목/설명 · **youtube/** 쇼츠 영상(1080×1920)과 배너
+
+## 쇼츠·릴스 2차 (v2)
+- **shorts_v2/** 9개 영상(1080×1920, 장면 시작·자막·루프) + **shorts_v2.txt** 제목/설명/일정/비디오 핀 문구
