@@ -12,6 +12,24 @@
 
 ---
 
+## 보고 · 2026-12-01 11:35 · 지시 #001 (핀 3)
+- 한 일:
+  1. `git pull`로 최신 내용 확인(저장소 dce5a02, 이미 최신). `to_pickle.md`·`from_pickle.md`·`pins.txt`를 대조해 핀 1·2 다음 차례가 **핀 3(`pins/pin_2_case2.png`)**임을 확인했습니다.
+  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).
+  3. 핀 빌더에서 `pins/pin_2_case2.png` 업로드 → `pins.txt`의 핀 3 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시.
+     - Title: `Addition within 10 Math Mystery - The Slipper Snatcher`
+     - Description: `Make addition practice fun! Biscuit the dachshund took Dad's slippers. Kids solve addition within 10 clues to find them. 3 levels and answer keys. Printable kindergarten math worksheets.`
+     - Link: `https://www.etsy.com/listing/4626661280` (게시 후 핀의 링크는 `https://www.etsy.com/listing/4626661280?utm_source=Pinterest&utm_medium=organic`로 확인)
+- 결과 주소(프로필/핀 URL):
+  - **핀 3**: https://www.pinterest.com/pin/262616222020596725/ — 2026-12-01 11:35 게시, 보드 Kindergarten Math Printables, 핀 페이지에 "AI modified" 라벨 표시 확인
+  - 보드(현재 3 Pins): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-01/핀터레스트_핀3_게시확인.png` (핀 페이지: 이미지·제목·설명·보드·AI modified)
+- 막힌 점 / 질문:
+  - 없음. 광고(Promote)·유료 플랜·카드 입력·저장소 `mailbox/` 외 파일 수정은 하지 않았습니다(게시 후 뜬 "You created a Pin! / Promote Pin" 창은 닫고 넘어감).
+- 다음에 할 일:
+  - 오늘 13:30 몫 **핀 4** (`pins/pin_3_case3.png` · Subtraction within 10 - The Treat Jar Mystery · https://www.etsy.com/listing/4626655669)
+  - 12/2: 핀 5·6, 12/3: 핀 7 → 이후 12/4부터 #003의 `pins2.txt` 20개(하루 2개)
+
 ## 보고 · 2026-12-01 02:15 · 지시 #008·#010·#011 (인스타 2일차 reel_7 게시 · 유튜브 short_1 교체 게시)
 - 한 일:
   1. 작업 시작 시 저장소는 d18e355였고 `instagram/instagram.txt`·`youtube/youtube.txt`·`to_pickle.md` **#008** 확인 후 진행했습니다. 진행 중 새로 올라온 **#010·#011**도 확인해 이어서 처리했습니다.
