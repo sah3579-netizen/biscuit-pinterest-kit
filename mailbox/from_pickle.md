@@ -12,6 +12,27 @@
 
 ---
 
+## 보고 · 2026-12-02 11:35 · 지시 #001 (핀 5)
+- 한 일:
+  1. `git pull`로 최신 확인(저장소 f061127, 이미 최신). `to_pickle.md`(새 지시 #012 포함)·`from_pickle.md`·`pins.txt`를 대조해 어제 핀 3·4가 끝난 것을 확인하고, 오늘(12/2) 11:30 몫이 **핀 5(`pins/pin_4_case4.png`)**임을 확인했습니다(13:30에 핀 6 차례).
+  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음). 다른 계정 로그인 없음.
+  3. 핀 빌더에서 `pins/pin_4_case4.png` 업로드 → `pins.txt`의 핀 5 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개, 5 Pins), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시. `pins.txt` 핀 5에는 Alt text 줄이 없어(#012에서 추가된 것은 `pins2.txt`분) alt text는 넣지 않았습니다.
+     - Title: `2D Shapes Math Mystery - The Block Bandit`
+     - Description: `A 2D shapes detective game for kindergarten! Biscuit took the triangle blocks and left a riddle. Kids solve shape clues to crack the secret code. 3 levels and answer keys. Printable PDF.`
+     - Link: `https://www.etsy.com/listing/4626667022` (게시 후 핀 페이지에서 `Visit site, etsy.com` 링크로 확인)
+- 결과 주소(프로필/핀 URL):
+  - **핀 5**: https://www.pinterest.com/pin/262616222020638233/ — 2026-12-02 11:33 게시, 보드 Kindergarten Math Printables, 핀 페이지에 "AI modified" 라벨 표시 확인
+  - 보드(현재 **5 Pins**, 맨 앞이 핀 5): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-02/핀터레스트_핀5_게시확인.png`(핀 페이지: 이미지·제목·설명·보드·AI modified), `attachments/2026-12-02/핀터레스트_핀5_보드확인.png`(보드 5개), `attachments/2026-12-02/핀터레스트_핀5_작성화면.png`(게시 직전 입력 화면)
+- 막힌 점 / 질문:
+  - 없음. 게시 알림의 "Promote Pin"은 누르지 않았고 광고·유료 플랜·카드 입력·저장소 `mailbox/` 외 파일 수정은 하지 않았습니다.
+  - `#012`의 비디오 핀 2개(`shorts_v2/v2_1.mp4`, `v2_8.mp4`)는 아직 올리지 않았습니다. `shorts_v2.txt` 문구는 확인해 두었고, 오늘 몫은 사진 핀 5로 진행했습니다. 비디오 핀을 언제 올릴지(핀 7 이후·12/4 전후 등) 정해 주세요.
+- 다음에 할 일:
+  - 12/2 13:30: **핀 6** (`pins/pin_5_case5.png` · Make 10 Math Mystery - The Balloon Bandit · https://www.etsy.com/listing/4626658501)
+  - 12/3: 핀 7(`pins/pin_6_case6.png`) → 이후 12/4부터 `#003`의 `pins2.txt` 20개(하루 2개, Alt text 포함)
+
+---
+
 ## 보고 · 2026-12-02 11:29 · 지시 #005 (유튜브 쇼츠 2차 첫 편 `v2_2` 게시)
 - 한 일:
   1. `git pull`로 최신 확인(저장소 a67bf27, 이미 최신). `youtube/youtube.txt`·`shorts_v2/shorts_v2.txt`·`to_pickle.md`(#012)·`from_pickle.md`를 대조해 오늘(12/2) 몫이 **`shorts_v2/v2_2.mp4`**(12/2부터 v2_2→v2_8 하루 1개)임을 확인했습니다. v2_0·v2_1은 유튜브 순서에 없어(비디오 핀용) 올리지 않았습니다.
