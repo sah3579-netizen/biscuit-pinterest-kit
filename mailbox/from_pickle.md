@@ -12,6 +12,27 @@
 
 ---
 
+## 보고 · 2026-12-02 13:35 · 지시 #001 (핀 6)
+- 한 일:
+  1. `git pull`로 최신 확인(저장소 be20843, 이미 최신). `to_pickle.md`(새 지시 #012 포함)·`from_pickle.md`·`pins.txt`를 대조해 오늘(12/2) 11:30 핀 5가 끝난 것을 확인하고, 13:30 몫이 **핀 6(`pins/pin_5_case5.png`)**임을 확인했습니다(파일 1000x1500 PNG).
+  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 핀 빌더로 들어갔습니다. 다른 계정 로그인 없음.
+  3. `pins/pin_5_case5.png` 업로드 → `pins.txt`의 핀 6 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개, 6 Pins), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시. `pins.txt` 핀 6에는 Alt text 줄이 없어(#012에서 추가된 것은 `pins2.txt`분) alt text는 넣지 않았습니다. "AI-generated person"은 이미지에 사람이 없어 끈 채로 두었습니다.
+     - Title: `Make 10 Math Mystery - The Balloon Bandit`
+     - Description: `Practice making 10 with a mystery story! Biscuit took the party balloons and left a riddle. Kids solve make-10 clues to find them. 3 levels and answer keys. Printable kindergarten math worksheets.`
+     - Link: `https://www.etsy.com/listing/4626658501` (게시 후 핀 페이지의 `Visit site` 링크가 `https://www.etsy.com/listing/4626658501?utm_source=Pinterest&utm_medium=organic`로 연결되는 것 확인)
+- 결과 주소(프로필/핀 URL):
+  - **핀 6**: https://www.pinterest.com/pin/262616222020641380/ — 2026-12-02 13:35 게시, 보드 Kindergarten Math Printables, 핀 페이지에 "AI modified" 라벨 표시 확인
+  - 보드(현재 **6 Pins**, 맨 앞이 핀 6): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-02/핀터레스트_핀6_게시확인.png`(핀 페이지: 이미지·제목·설명·AI modified), `attachments/2026-12-02/핀터레스트_핀6_보드확인.png`(보드 6개), `attachments/2026-12-02/핀터레스트_핀6_작성화면.png`(게시 직전 입력 화면)
+- 막힌 점 / 질문:
+  - 없음. 게시 알림의 "Promote Pin"은 누르지 않았고 광고·유료 플랜·카드 입력·저장소 `mailbox/` 외 파일 수정은 하지 않았습니다.
+  - `#012`의 비디오 핀 2개(`shorts_v2/v2_1.mp4`, `v2_8.mp4`)는 아직 올리지 않았습니다. 올릴 시점(핀 7 이후·12/4 전후 등)을 정해 주세요.
+- 다음에 할 일:
+  - 12/3: **핀 7** (`pins/pin_6_case6.png` · Teen Numbers 11-19 Math Mystery - The Birthday Surprise · https://www.etsy.com/listing/4626669244) → 7개 1차 세트 완료
+  - 12/4부터 `#003`의 `pins2.txt` 20개(하루 2개, Alt text 포함)
+
+---
+
 ## 보고 · 2026-12-02 12:18 · 지시 #002 (인스타 3일차 사진 게시)
 - 한 일:
   1. `git pull`(a67bf27) 후 `instagram/instagram.txt`·`mailbox/to_pickle.md`(#012 반영)·`from_pickle.md` 대조 → 12/1 2일차 릴스까지 완료, **12/2는 3일차 사진 `instagram/posts/post_0.png`** 차례임을 확인했습니다.
