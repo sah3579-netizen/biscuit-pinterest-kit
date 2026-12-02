@@ -12,6 +12,28 @@
 
 ---
 
+## 보고 · 2026-12-02 11:29 · 지시 #005 (유튜브 쇼츠 2차 첫 편 `v2_2` 게시)
+- 한 일:
+  1. `git pull`로 최신 확인(저장소 a67bf27, 이미 최신). `youtube/youtube.txt`·`shorts_v2/shorts_v2.txt`·`to_pickle.md`(#012)·`from_pickle.md`를 대조해 오늘(12/2) 몫이 **`shorts_v2/v2_2.mp4`**(12/2부터 v2_2→v2_8 하루 1개)임을 확인했습니다. v2_0·v2_1은 유튜브 순서에 없어(비디오 핀용) 올리지 않았습니다.
+  2. 파일 확인: `v2_2.mp4` 1,332,617바이트 · 10.0초 · 1080x1920 · **오디오 트랙(mp4a) 포함** → 배경음 들어간 파일이 맞습니다(앱에서 음악 추가 안 함).
+  3. YouTube Studio에서 채널이 `Biscuit & Friends Learning`(`UCVXEUJp6f8rJffn0l7HV11g`)인 것을 확인하고 업로드. `shorts_v2.txt` v2_2 항목을 **한 글자도 바꾸지 않고** 입력:
+     - 제목: `Addition within 10 Math Mystery for Kindergarten | Who Took Dad's Slippers? #shorts`
+     - 설명: `Kindergarten addition within 10 math mystery with printable worksheets.` / `Dad's slippers are gone! Solve addition clues to find them. 3 levels, answer keys.` / `Printable PDF: https://www.etsy.com/listing/4626661280` / 해시태그 5개
+     - "아동용": **아니요**, AI 표시("변경되었거나 합성된 콘텐츠"): **예**, 카테고리: **교육**, 재생목록 **Kindergarten Math Mysteries**(`PLRuyEt86YoB0`)에 추가, **공개** 게시. 저작권 검사·검토 단계 모두 문제 없음.
+  4. 게시 후 채널 계정(`@biscuitfriendslearn`)으로 Etsy 링크 댓글 1개를 남겼습니다: `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 **일반 댓글**만, 고정은 못 했습니다).
+- 결과 주소(프로필/핀 URL):
+  - **v2_2 쇼츠**: https://youtube.com/shorts/RUglHULD6M0 — 0:11, **공개**, 게시일 2026. 12. 2., 파일명 `v2_2.mp4`, 좋아요/조회 초기 상태(조회수 없음), 댓글 1개, 화면에 "AI로 생성된 콘텐츠" 라벨 표시
+  - 재생목록: https://www.youtube.com/playlist?list=PLRuyEt86YoB0 — 공개, **동영상 3개**, 맨 위가 이번 v2_2 (Who Took Dad's Slippers? / Addition within 10 썸네일로 확인)
+  - 확인 스크린샷: `attachments/2026-12-02/비스킷_유튜브_v2_2_댓글확인.png`(영상 화면 + 댓글 1건), `attachments/2026-12-02/비스킷_유튜브_v2_2_재생목록확인.png`(재생목록 3개)
+- 막힌 점 / 질문:
+  - 없음(게시·재생목록·댓글 모두 완료). 댓글 **고정**과 설명란 외부 링크 클릭은 지난번과 같이 전화번호 인증이 필요해 그대로 일반 댓글로만 두었습니다 → https://www.youtube.com/verify
+  - 광고·유료 플랜·카드 입력·`mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/3: `v2_3.mp4` — Subtraction within 10 Math Mystery for Kindergarten | Who Emptied the Treat Jar? #shorts (Etsy 4626655669)
+  - 12/4 v2_4, 12/5 v2_5, 12/6 v2_6, 12/7 v2_7, 12/8 v2_8 순서. v2_8까지 끝나면 새 지시 전에는 올릴 것이 없습니다.
+
+---
+
 ## 보고 · 2026-12-01 15:53 · 조회수 점검 결과 + 다음 영상 반영 요청 (#012)
 
 - 세 채널 실제 수치를 확인했어요(2026-12-01 15:40 KST 기준).
