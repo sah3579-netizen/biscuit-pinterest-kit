@@ -23,14 +23,14 @@
 | 2 | @misscalistaho | 1,276 | Kindergarten / Southern California | 2026-11-25 | DM (Target 등 브랜드 협업 이력) | 2026-11-30 |  |  |  |
 | 3 | @thepinkkinderteacher | 4,858 | Kindergarten / Colorado | 2026-11-16 | DM (Amythe·Jackson 러그 협찬 이력) | 2026-11-30 |  |  |  |
 | 4 | @teacherbutextra | 3,646 | Kindergarten / Miami, FL | 2026-11-21 | DM (BooooomJackson 러그 #gifted 게시) | 2026-11-30 |  |  |  |
-| 5 | @heyitsmrsboyd | 6,009 | Kindergarten / Arizona | 2026-11-28 | 이메일 heyitsmrsboyd@gmail.com · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
+| 5 | @heyitsmrsboyd | 6,009 | Kindergarten / Arizona | 2026-11-28 | 이메일 (이메일 비공개) · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
 | 6 | @the_kindergarten_chronicles | 9,261 | Kindergarten / Florida | 2026-11-29 | DM (Kindergarten Crate 협업) | 2026-12-01 |  |  |  |
-| 7 | @learn_with_mrs_coppinger | 6,918 | Pre-K / 미국 | 2026-11-28 | 이메일 palaghianusimona@gmail.com · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
+| 7 | @learn_with_mrs_coppinger | 6,918 | Pre-K / 미국 | 2026-11-28 | 이메일 (이메일 비공개) · DM도 가능(팔로우+DM 완료) | 2026-12-01 |  |  |  |
 | 8 | @cklainfirstgrade | 6,490 | 1st grade / 미국 | 2026-11-25 | DM (bio: linktr.ee) | 2026-12-01 |  |  |  |
 | 9 | @a.latte.elementary | 2,264 | 1st grade / 미국 | 2026-11-21 | DM (bio: linktr.ee, 'Collabs' 하이라이트) |  |  |  |  |
 | 10 | @teaching.in.the.bluegrass | 4,462 | 1st grade / Kentucky | 2026-11-2x (Thanksgiving 주간) | DM (BooooomJackson 러그 코드) |  |  |  |  |
 | 11 | @hearditinfirst | 3,095 | 1st grade / 미국 | 2026-11-27 | DM (threebirdnest 등 브랜드 코드) |  |  |  |  |
-| 12 | @ashleys_adventures___ | 1,913 | 1st grade / 미국 | 2026-11-19 | 이메일 Ashleyvaught16@gmail.com |  |  |  |  |
+| 12 | @ashleys_adventures___ | 1,913 | 1st grade / 미국 | 2026-11-19 | 이메일 (이메일 비공개) |  |  |  |  |
 | 13 | @muscle.and.magic | 1,864 | 1st grade / 미국 | 2026-11-20 | DM (QBall #gifted 협찬) |  |  |  |  |
 | 14 | @firstieland | 6,148 | 1st grade / Cleveland, OH | 2026-11-29 | DM (TPT·팟캐스트 홍보 비중 높음) |  |  |  |  |
 | 15 | @shipshapeelementary | 7,397 | 1st grade / 미국 | 2026-11-2x (Christmas 카운트다운 '이번 주') | DM (TPT 상품 홍보 위주) |  |  |  |  |

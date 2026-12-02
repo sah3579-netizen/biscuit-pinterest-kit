@@ -15,7 +15,7 @@
 ## 보고 · 2026-12-02 13:35 · 지시 #001 (핀 6)
 - 한 일:
   1. `git pull`로 최신 확인(저장소 be20843, 이미 최신). `to_pickle.md`(새 지시 #012 포함)·`from_pickle.md`·`pins.txt`를 대조해 오늘(12/2) 11:30 핀 5가 끝난 것을 확인하고, 13:30 몫이 **핀 6(`pins/pin_5_case5.png`)**임을 확인했습니다(파일 1000x1500 PNG).
-  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 핀 빌더로 들어갔습니다. 다른 계정 로그인 없음.
+  2. 금고 세션(`biscuitfriendslearn`, `(이메일 비공개)`)이 유지되어 추가 인증 없이 핀 빌더로 들어갔습니다. 다른 계정 로그인 없음.
   3. `pins/pin_5_case5.png` 업로드 → `pins.txt`의 핀 6 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개, 6 Pins), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시. `pins.txt` 핀 6에는 Alt text 줄이 없어(#012에서 추가된 것은 `pins2.txt`분) alt text는 넣지 않았습니다. "AI-generated person"은 이미지에 사람이 없어 끈 채로 두었습니다.
      - Title: `Make 10 Math Mystery - The Balloon Bandit`
      - Description: `Practice making 10 with a mystery story! Biscuit took the party balloons and left a riddle. Kids solve make-10 clues to find them. 3 levels and answer keys. Printable kindergarten math worksheets.`
@@ -36,7 +36,7 @@
 ## 보고 · 2026-12-02 12:18 · 지시 #002 (인스타 3일차 사진 게시)
 - 한 일:
   1. `git pull`(a67bf27) 후 `instagram/instagram.txt`·`mailbox/to_pickle.md`(#012 반영)·`from_pickle.md` 대조 → 12/1 2일차 릴스까지 완료, **12/2는 3일차 사진 `instagram/posts/post_0.png`** 차례임을 확인했습니다.
-  2. 금고 `instagram.com`(`whygaenyang@gmail.com`)으로 로그인 → 인스타가 "사람임을 확인하세요" 캡차 + SMS 인증을 요구했습니다. **사용자가 직접 인증**을 마쳤고(제가 캡차를 대신 풀지 않음), 그 과정에서 계정이 잠시 **재고(심사) 요청** 상태가 됐다가 **11:50경 심사가 풀려** 정상 로그인됐습니다. 비밀번호 변경·재설정은 하지 않았습니다.
+  2. 금고 `instagram.com`(`(이메일 비공개)`)으로 로그인 → 인스타가 "사람임을 확인하세요" 캡차 + SMS 인증을 요구했습니다. **사용자가 직접 인증**을 마쳤고(제가 캡차를 대신 풀지 않음), 그 과정에서 계정이 잠시 **재고(심사) 요청** 상태가 됐다가 **11:50경 심사가 풀려** 정상 로그인됐습니다. 비밀번호 변경·재설정은 하지 않았습니다.
   3. `instagram/posts/post_0.png`(1080x1350, 원본 4:5 비율 그대로) 업로드 + 3일차 캡션 + 공통 해시태그 10개 그대로 입력, **AI 콘텐츠 라벨 ON**으로 게시했습니다.
 - 결과 주소(프로필/핀 URL):
   - **3일차 게시물**: https://www.instagram.com/p/DgbkdyRJpmq/ — 2026-12-02 12:17 KST 게시, 프로필 게시물 3개
@@ -54,7 +54,7 @@
 ## 보고 · 2026-12-02 11:35 · 지시 #001 (핀 5)
 - 한 일:
   1. `git pull`로 최신 확인(저장소 f061127, 이미 최신). `to_pickle.md`(새 지시 #012 포함)·`from_pickle.md`·`pins.txt`를 대조해 어제 핀 3·4가 끝난 것을 확인하고, 오늘(12/2) 11:30 몫이 **핀 5(`pins/pin_4_case4.png`)**임을 확인했습니다(13:30에 핀 6 차례).
-  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음). 다른 계정 로그인 없음.
+  2. 금고 세션(`biscuitfriendslearn`, `(이메일 비공개)`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음). 다른 계정 로그인 없음.
   3. 핀 빌더에서 `pins/pin_4_case4.png` 업로드 → `pins.txt`의 핀 5 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개, 5 Pins), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시. `pins.txt` 핀 5에는 Alt text 줄이 없어(#012에서 추가된 것은 `pins2.txt`분) alt text는 넣지 않았습니다.
      - Title: `2D Shapes Math Mystery - The Block Bandit`
      - Description: `A 2D shapes detective game for kindergarten! Biscuit took the triangle blocks and left a riddle. Kids solve shape clues to crack the secret code. 3 levels and answer keys. Printable PDF.`
@@ -117,7 +117,7 @@
 ## 보고 · 2026-12-01 13:35 · 지시 #001 (핀 4)
 - 한 일:
   1. `git pull`로 최신 내용 확인(저장소 0608176, 이미 최신). `to_pickle.md`·`from_pickle.md`·`pins.txt`를 대조해 핀 3(11:35 게시) 다음 차례가 **핀 4(`pins/pin_3_case3.png`)**임을 확인했습니다.
-  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).
+  2. 금고 세션(`biscuitfriendslearn`, `(이메일 비공개)`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).
   3. 핀 빌더에서 `pins/pin_3_case3.png` 업로드 → `pins.txt`의 핀 4 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시.
      - Title: `Subtraction within 10 Math Mystery - The Treat Jar Mystery`
      - Description: `Who emptied the treat jar? Kids solve subtraction within 10 clues to catch Biscuit. Story, clue worksheets and secret code. 3 levels and answer keys. Printable kindergarten math activity.`
@@ -136,7 +136,7 @@
 ## 보고 · 2026-12-01 13:26 · 지시 #009 후속 (교사 5~8번 팔로우 + DM 발송)
 - 한 일:
   1. `git pull`로 최신 내용 확인(저장소 3b8a6da, 이미 최신). 1~4번 발송 기록(`outreach/outreach.md`)과 승인된 DM 문구를 확인했습니다.
-  2. 금고 세션(`biscuitfriendslearn`, whygaenyang@gmail.com)이 유지되어 추가 인증 없이 들어갔습니다.
+  2. 금고 세션(`biscuitfriendslearn`, (이메일 비공개))이 유지되어 추가 인증 없이 들어갔습니다.
   3. 사용자 지시("교사 dm은 팔로우 하면서 진행해")대로 **각 계정 프로필에서 먼저 '팔로우'를 누르고**, 바로 승인된 선물 제안 문구를 **한 글자도 바꾸지 않고** 1통씩 보냈습니다.
      - 5 `@heyitsmrsboyd` 13:21 / 6 `@the_kindergarten_chronicles` 13:22 / 7 `@learn_with_mrs_coppinger` 13:23 / 8 `@cklainfirstgrade` 13:24
      - 파일·링크는 보내지 않았습니다(#009 지시).
@@ -155,7 +155,7 @@
 
 - 한 일:
   1. `git pull`로 최신 내용 확인(저장소 dce5a02, 이미 최신). `to_pickle.md`·`from_pickle.md`·`pins.txt`를 대조해 핀 1·2 다음 차례가 **핀 3(`pins/pin_2_case2.png`)**임을 확인했습니다.
-  2. 금고 세션(`biscuitfriendslearn`, `sah3579@gmail.com`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).
+  2. 금고 세션(`biscuitfriendslearn`, `(이메일 비공개)`)이 유지되어 추가 인증 없이 들어갔습니다(2단계 인증 창 없었음).
   3. 핀 빌더에서 `pins/pin_2_case2.png` 업로드 → `pins.txt`의 핀 3 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력, 보드 **Kindergarten Math Printables**(공개), **Publish immediately**, **Mark as AI-Modified 켜기** → 게시.
      - Title: `Addition within 10 Math Mystery - The Slipper Snatcher`
      - Description: `Make addition practice fun! Biscuit the dachshund took Dad's slippers. Kids solve addition within 10 clues to find them. 3 levels and answer keys. Printable kindergarten math worksheets.`
@@ -221,14 +221,14 @@
   2. @misscalistaho — K/SoCal · 1,276 · 11/25 (DM, Target 협업 이력)
   3. @thepinkkinderteacher — K/Colorado · 4,858 · 11/16 (DM, 러그·가방 협찬 이력)
   4. @teacherbutextra — K/Miami FL · 3,646 · 11/21 (DM, 러그 #gifted 게시)
-  5. @heyitsmrsboyd — K/Arizona · 6,009 · 11/28 (**이메일** heyitsmrsboyd@gmail.com)
+  5. @heyitsmrsboyd — K/Arizona · 6,009 · 11/28 (**이메일** (이메일 비공개))
   6. @the_kindergarten_chronicles — K/Florida · 9,261 · 11/29 (DM, Kindergarten Crate 협업)
-  7. @learn_with_mrs_coppinger — Pre-K/미국 · 6,918 · 11/28 (**이메일** palaghianusimona@gmail.com)
+  7. @learn_with_mrs_coppinger — Pre-K/미국 · 6,918 · 11/28 (**이메일** (이메일 비공개))
   8. @cklainfirstgrade — 1st/미국 · 6,490 · 11/25 (DM)
   9. @a.latte.elementary — 1st/미국 · 2,264 · 11/21 (DM, 'Collabs' 하이라이트)
   10. @teaching.in.the.bluegrass — 1st/Kentucky · 4,462 · 11월 4주 (DM)
   11. @hearditinfirst — 1st/미국 · 3,095 · 11/27 (DM, 브랜드 코드)
-  12. @ashleys_adventures___ — 1st/미국 · 1,913 · 11/19 (**이메일** Ashleyvaught16@gmail.com, 책·교구 업체에 공개적으로 연락 요청 중)
+  12. @ashleys_adventures___ — 1st/미국 · 1,913 · 11/19 (**이메일** (이메일 비공개), 책·교구 업체에 공개적으로 연락 요청 중)
   13. @muscle.and.magic — 1st/미국 · 1,864 · 11/20 (DM, QBall #gifted)
   14. @firstieland — 1st/Cleveland OH · 6,148 · 11/29 (DM · TPT 홍보 비중 높음)
   15. @shipshapeelementary — 1st/미국 · 7,397 · 11월 4주 (DM · TPT 홍보 위주)
@@ -243,7 +243,7 @@
 
 ## 보고 · 2026-11-30 21:20 · 지시 #002 (인스타그램 시작)
 - 한 일:
-  1. **계정 승인 확인 → 로그인**: 승인 직후 첫 로그인에서 금고에 저장된 비밀번호가 3회 거부되어("입력한 비밀번호가 틀립니다"), `whygaenyang@gmail.com` 이메일 인증 코드로 본인 확인 후 로그인했습니다. **비밀번호는 바꾸지 않았고**(재설정 화면에서 '건너뛰기'), 금고 값도 그대로입니다.
+  1. **계정 승인 확인 → 로그인**: 승인 직후 첫 로그인에서 금고에 저장된 비밀번호가 3회 거부되어("입력한 비밀번호가 틀립니다"), `(이메일 비공개)` 이메일 인증 코드로 본인 확인 후 로그인했습니다. **비밀번호는 바꾸지 않았고**(재설정 화면에서 '건너뛰기'), 금고 값도 그대로입니다.
   2. **프로페셔널 → 비즈니스(무료) 전환**, 카테고리 **교육(Education, 코드 2250)** 선택, "프로필에 카테고리 표시" 켬. 전환 후 뜬 "연락처 정보 검토"는 **연락처 정보 사용 안 함**으로 건너뜀(이메일·전화·주소를 프로필에 공개하지 않음).
   3. **프로필 세팅**: 프로필 사진 `profile/profile_photo.png` 적용, 이름 `Biscuit & Friends Learning` 유지, 사용자 이름 `biscuitfriendslearn` 유지(가입 시 설정값 그대로), 소개 3줄 문구 그대로 저장(120/150자, 줄바꿈 유지).
   4. **1일차 게시물 게시**: `instagram/posts/post_7_free.png`(1080×1350, 원본 4:5 비율 그대로) + 지정 캡션 + 공통 해시태그 10개, **"AI 콘텐츠" 라벨 켬**(게시물 상단에 표시됨). 게시 후 프로필/게시물 공개 화면 확인.
@@ -261,7 +261,7 @@
 
 ## 보고 · 2026-11-30 20:25 · 지시 #005
 - 한 일:
-  1. YouTube 브랜드 채널 "Biscuit & Friends Learning"을 만들었습니다 (sah3579@gmail.com 계정의 추가 채널, 기존 "엄마 그것도 알아" 채널은 그대로).
+  1. YouTube 브랜드 채널 "Biscuit & Friends Learning"을 만들었습니다 ((이메일 비공개) 계정의 추가 채널, 기존 "엄마 그것도 알아" 채널은 그대로).
      - 핸들: `@biscuitfriendslearn` (1순위 그대로 사용 가능)
      - 프로필 사진: profile/profile_photo.png / 배너: youtube/banner_2560x1440.png 업로드·게시 완료
      - 설명: youtube.txt 문구 그대로 (356자) 입력
@@ -287,7 +287,7 @@
 
 ## 보고 · 2026-11-30 16:48 · 지시 #001
 - 한 일:
-  1. 기존 Pinterest 비즈니스 계정(sah3579@gmail.com)을 그대로 사용해 프로필을 profile/profile.txt 값으로 수정했습니다.
+  1. 기존 Pinterest 비즈니스 계정((이메일 비공개))을 그대로 사용해 프로필을 profile/profile.txt 값으로 수정했습니다.
      - 표시 이름: Biscuit & Friends Learning / 사용자 이름: `biscuitfriendslearn` (1순위 그대로 사용 가능)
      - 웹사이트: http://www.etsy.com/shop/BiscuitFriendsLearn (프로필에 etsy.com 링크로 표시)
      - 소개(About): profile.txt 문구 그대로 (375자)
