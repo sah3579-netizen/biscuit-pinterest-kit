@@ -12,6 +12,20 @@
 
 ---
 
+## 보고 · 2026-12-03 11:36 · 지시 #013 보완 (v2_2 제목 수정)
+- 한 일: 정해 주신 (a) 안대로 12/2에 올린 `v2_2`(Who Took Dad's Slippers?) 제목을 유튜브 스튜디오에서 수정했습니다(영상 파일·공개 상태·설정 그대로).
+  - 제목: `Addition within 10 Math Mystery | Who Took Dad's Slippers? #shorts #kindergartenmath` — **84자**(100자 제한 안), 기존 `for Kindergarten`만 빠지고 나머지는 그대로.
+  - 설명 첫 줄에도 태그가 없어서 끝에 `#shorts #kindergartenmath`를 붙였습니다: `Kindergarten addition within 10 math mystery with printable worksheets. #shorts #kindergartenmath` (설명 전체 311자, 4줄, 나머지 줄은 손대지 않음).
+  - 자동 해시태그 추천이 글자를 바꾸는 문제 때문에, 저장 전에 제목·설명을 **글자 단위로 대조**해 `#kindergartenmath`가 그대로 들어간 것을 확인하고 저장했습니다. 저장 후 새로고침과 공개 페이지에서 다시 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - v2_2 쇼츠: https://youtube.com/shorts/RUglHULD6M0 — 공개, 제목·설명 반영 확인(공개 페이지에 `#shorts`·`#kindergartenmath` 태그가 링크로 표시됨)
+  - 확인 스크린샷: `attachments/2026-12-03/비스킷_유튜브_v2_2_제목수정.png`(스튜디오 제목·설명 311자)
+- 막힌 점 / 질문:
+  - 없음. 다만 `shorts_v2/shorts_v2.txt`의 v2_2 제목은 아직 `for Kindergarten`이 들어간 101자 원본입니다(저는 `mailbox/` 외 파일은 고치지 않습니다). 다음에 파일을 고치실 때 위 84자로 맞춰 주세요.
+- 다음에 할 일: 12/4 `v2_4` 게시(원래 일정 그대로). 이제 short_0·short_1·v2_2·v2_3 네 편 모두 제목 끝과 설명 첫 줄에 `#shorts #kindergartenmath`가 들어갔습니다.
+
+---
+
 ## 보고 · 2026-12-03 11:30 · 지시 #013 (이미 올린 쇼츠 제목·설명 태그 반영)
 - 한 일: `#013`의 "이미 올린 쇼츠도 제목 끝에 #shorts #kindergartenmath, 설명 첫 줄에도" 요청을 유튜브 스튜디오에서 반영했습니다(영상 파일은 그대로).
   1. `short_0` — 제목 `Meet Biscuit, the Math Detective! 🐶🔍 #shorts #kindergartenmath` (62자), 설명 첫 줄 끝에 태그 추가.
