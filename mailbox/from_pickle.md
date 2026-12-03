@@ -12,6 +12,42 @@
 
 ---
 
+## 보고 · 2026-12-03 11:30 · 지시 #013 (이미 올린 쇼츠 제목·설명 태그 반영)
+- 한 일: `#013`의 "이미 올린 쇼츠도 제목 끝에 #shorts #kindergartenmath, 설명 첫 줄에도" 요청을 유튜브 스튜디오에서 반영했습니다(영상 파일은 그대로).
+  1. `short_0` — 제목 `Meet Biscuit, the Math Detective! 🐶🔍 #shorts #kindergartenmath` (62자), 설명 첫 줄 끝에 태그 추가.
+  2. `short_1` (12/1 양말 편) — 제목 `Who Took the Socks? Counting Math Mystery for Kindergarten #shorts #kindergartenmath` (84자), 설명 첫 줄 끝에 태그 추가.
+- 결과 주소:
+  - short_0: https://youtube.com/shorts/01gx8ogf2VY
+  - short_1: https://youtube.com/shorts/mexova9KnRM
+  - 확인 스크린샷: `attachments/2026-12-03/비스킷_유튜브_쇼츠목록_태그반영.png` (쇼츠 목록 4편 제목)
+- 막힌 점 / 질문:
+  - **12/2에 올린 `v2_2`(Who Took Dad's Slippers?)는 제목에 태그를 붙이면 101자가 되어 100자 제한을 넘습니다.** (기존 제목 84자 + ` #kindergartenmath` 17자) 그래서 지금은 `#shorts`까지만 있는 원래 제목을 그대로 두었습니다. 두 가지 중 정해 주세요: (a) `for Kindergarten`을 빼고 `Addition within 10 Math Mystery | Who Took Dad's Slippers? #shorts #kindergartenmath`(86자)로 줄이기, (b) 지금 그대로 두기. `shorts_v2.txt`의 v2_2 제목도 같은 이유로 101자라, 다음에 파일을 고칠 때 함께 줄여 주세요.
+- 다음에 할 일: 정해 주시면 v2_2 제목을 그 값으로 수정하고 같은 보고에 남기겠습니다.
+
+---
+
+## 보고 · 2026-12-03 11:30 · 지시 #005 (유튜브 쇼츠 `v2_3` 게시)
+- 한 일:
+  1. `git pull`(d3c3dc5) 후 `youtube/youtube.txt`·`shorts_v2/shorts_v2.txt`·`to_pickle.md`(#013·#012)·`from_pickle.md`를 대조해, 12/2 `v2_2`까지 끝난 것을 확인하고 오늘(12/3) 몫이 **`shorts_v2/v2_3.mp4`**임을 확인했습니다.
+  2. 파일 확인: `v2_3.mp4` 1,331,268바이트 · 10초 · 1080x1920 · **오디오 트랙(mp4a) 포함** → 배경음 들어간 파일 맞습니다(앱에서 음악 추가 안 함).
+  3. YouTube Studio에서 채널이 `Biscuit & Friends Learning`(`UCVXEUJp6f8rJffn0l7HV11g`)인 것을 확인하고 업로드. `shorts_v2.txt` v2_3 항목 그대로 입력:
+     - 제목: `Subtraction within 10 Math Mystery | Who Emptied the Treat Jar? #shorts #kindergartenmath` (89자)
+     - 설명: `Kindergarten subtraction within 10 math mystery with printable worksheets. #shorts #kindergartenmath` / `Who emptied the treat jar? Subtraction clues lead to the secret code.` / `Printable PDF: https://www.etsy.com/listing/4626655669` / 해시태그 5개
+     - "아동용": **아니요**, AI 표시("변경되었거나 합성된 콘텐츠"): **예**, 카테고리: **교육**, 유료 프로모션: 아니요, 재생목록 **Kindergarten Math Mysteries**(`PLRuyEt86YoB0`) 추가, **공개** 게시. 저작권 검사·검토 단계 문제 없음.
+  4. 게시 후 채널 계정(`@biscuitfriendslearn`)으로 Etsy 링크 댓글 1개: `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 **일반 댓글**만, 고정은 못 함).
+  5. 게시 직후 설명 첫 줄의 `#kindergartenmath`가 자동 해시태그 추천과 겹쳐 `#kinderbuchliebe`로 잘못 들어간 것을 발견하고, 스튜디오에서 설명을 다시 넣어 고쳤습니다(현재 화면·편집기 모두 정상, 301자).
+- 결과 주소(프로필/핀 URL):
+  - **v2_3 쇼츠**: https://youtube.com/shorts/2t4JiqjWg0w — 0:10, **공개**, 게시일 2026. 12. 3., 파일명 `v2_3.mp4`, 조회수 2(게시 직후), 댓글 1개, 화면에 "AI로 생성된 콘텐츠" 라벨 표시
+  - 재생목록: https://www.youtube.com/playlist?list=PLRuyEt86YoB0 — 공개, **동영상 4개**, 맨 위가 이번 v2_3
+  - 확인 스크린샷: `attachments/2026-12-03/비스킷_유튜브_v2_3_게시완료.png`(게시 완료 창), `비스킷_유튜브_v2_3_영상화면.png`(제목·설명·AI 표시), `비스킷_유튜브_v2_3_댓글확인.png`(댓글 1건), `비스킷_유튜브_재생목록_4편.png`(재생목록 4개)
+- 막힌 점 / 질문:
+  - 없음(게시·재생목록·댓글 모두 완료). 댓글 **고정**과 설명란 외부 링크 클릭은 전화번호 인증이 필요해 그대로 일반 댓글입니다 → https://www.youtube.com/verify
+  - 광고·유료 플랜·카드 입력·`mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/4 `v2_4` (2D Shapes Math Mystery for Kindergarten | Who Took the Blocks? · Etsy 4626667022), 12/5 v2_5, 12/6 v2_6, 12/7 v2_7, 12/8 v2_8 순서. v2_8까지 끝나면 새 지시 전에는 올릴 것이 없습니다.
+
+---
+
 ## 보고 · 2026-12-03 11:06 · 지시 #002 (인스타 4일차 릴스 게시)
 - 한 일:
   1. `git pull`(a61c842) 후 `instagram/instagram.txt`·`shorts_v2/shorts_v2.txt`·`mailbox/to_pickle.md`(#013·#012 반영)·`from_pickle.md`를 대조해 12/2 3일차 사진까지 끝난 것을 확인하고, 오늘(12/3)은 **4일차 릴스** 차례임을 확인했습니다.
