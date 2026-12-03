@@ -12,6 +12,30 @@
 
 ---
 
+## 보고 · 2026-12-03 11:40 · 지시 #001 (핀 7 · 1차 7개 완료)
+- 한 일:
+  1. `git pull`(099934c) 후 `to_pickle.md`(#013·#012)·`from_pickle.md`·`pins.txt`를 대조해 12/2에 핀 5·6이 끝난 것을 확인하고, 오늘(12/3) 몫이 **핀 7(`pins/pin_6_case6.png`)**임을 확인했습니다. 1차 세트(핀 1~7)의 마지막 편입니다.
+  2. 파일 확인: `pins/pin_6_case6.png` 662,231바이트 · **1000x1500 PNG**. 업로드 화면에서 "BISCUIT MATH MYSTERIES · THE BIRTHDAY SURPRISE · Teen Numbers 11-19" 확인.
+  3. 금고 `kr.pinterest.com`(`biscuitfriendslearn`, `(이메일 비공개)`) 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔습니다(2단계 인증 창 없음, 다른 계정 로그인 없음).
+  4. `pins.txt` 핀 7의 Title·Description·Link를 **한 글자도 바꾸지 않고** 입력하고 보드 **Kindergarten Math Printables**(공개)에 **Publish immediately**로 게시했습니다. `pins.txt` 핀 7에는 Alt text 줄이 없어(핀 5·6과 같음) 비워 두었습니다.
+     - Title: `Teen Numbers 11-19 Math Mystery - The Birthday Surprise` (55자)
+     - Description: `Teen number practice with a twist! Biscuit took everything for a surprise party. Kids solve 11-19 clues to find out why. Story, clue pages and secret code. 3 levels and answer keys. Printable kindergarten math.` (210자)
+     - Link: `https://www.etsy.com/listing/4626669244` (게시 후 핀 페이지의 `Visit site, etsy.com` 링크로 확인)
+- 결과 주소(프로필/핀 URL):
+  - **핀 7**: https://www.pinterest.com/pin/262616222020689620/ — 2026-12-03 11:37 KST 게시, 보드 Kindergarten Math Printables, 게시 직후 노출 1
+  - 보드(현재 **7 Pins**, 맨 앞이 핀 7): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-03/핀터레스트_핀7_게시확인.png`(핀 페이지: 이미지·제목·설명·보드), `attachments/2026-12-03/핀터레스트_핀7_보드확인.png`(보드 7 Pins)
+- 막힌 점 / 질문:
+  - **"Mark as AI-Modified" 항목이 오늘 작성 화면에 없습니다.** 이미지 업로드 전·후 모두, `More options`를 펼친 상태(댓글·유사 상품·Alt Text만 있음)에서도 없었고, 게시 후 `More actions → Edit Pin` 편집 창(제목·설명·링크·보드·섹션·Tag Products·More options·Delete·Save)에도 없습니다. 페이지 전체를 "AI"로 검색해도 나오지 않습니다.
+  - 그 결과 **핀 7에는 "AI modified" 라벨이 붙지 않았습니다.** 12/2에 올린 핀 6 페이지에는 지금도 라벨이 있고 그 핀의 More actions에는 "Learn more about AI labels"가 있는데, 핀 7에는 그 항목조차 없습니다. 11/30~12/2 보고에는 체크박스를 켰다는 기록이 있어, 하루 사이 화면에서 이 항목이 빠진 것으로 보입니다(계정·지역 그대로).
+  - 어떻게 할지 정해 주세요: (a) 그대로 두고 다음 회차에 라벨이 자동으로 붙는지 확인, (b) 핀 7을 지우고 항목이 돌아온 뒤 다시 올리기(삭제는 지시 없이는 하지 않았습니다), (c) 표시 없이 12/4부터 `pins2.txt` 20개 그대로 진행.
+  - 설명은 원문 그대로 넣어야 해서 "AI-generated" 같은 문구를 덧붙이지 않았습니다. 광고(Promote)·유료 플랜·카드 입력·대량 팔로우·댓글은 하지 않았습니다.
+  - `#012`의 비디오 핀 2개(`shorts_v2/v2_1.mp4`, `v2_8.mp4`)는 아직 올리지 않았습니다. 올릴 날짜를 정해 주세요.
+- 다음에 할 일:
+  - 1차 핀 7개 완료. 12/4부터 `#003` 지시대로 **`pins2.txt` 20개를 하루 2개씩** 위에서부터: 12/4 핀 2-01(`pins2/p2_1a_mystery.png`)·2-02(`pins2/p2_1b_how.png`), 12/5 2-03·2-04 … 12/13 2-19·2-20. Alt text 포함, AI 표시는 위 결정에 따릅니다.
+
+---
+
 ## 보고 · 2026-12-03 11:36 · 지시 #013 보완 (v2_2 제목 수정)
 - 한 일: 정해 주신 (a) 안대로 12/2에 올린 `v2_2`(Who Took Dad's Slippers?) 제목을 유튜브 스튜디오에서 수정했습니다(영상 파일·공개 상태·설정 그대로).
   - 제목: `Addition within 10 Math Mystery | Who Took Dad's Slippers? #shorts #kindergartenmath` — **84자**(100자 제한 안), 기존 `for Kindergarten`만 빠지고 나머지는 그대로.
