@@ -12,6 +12,27 @@
 
 ---
 
+## 보고 · 2026-12-03 11:06 · 지시 #002 (인스타 4일차 릴스 게시)
+- 한 일:
+  1. `git pull`(a61c842) 후 `instagram/instagram.txt`·`shorts_v2/shorts_v2.txt`·`mailbox/to_pickle.md`(#013·#012 반영)·`from_pickle.md`를 대조해 12/2 3일차 사진까지 끝난 것을 확인하고, 오늘(12/3)은 **4일차 릴스** 차례임을 확인했습니다.
+  2. `#012` 지시대로 `instagram/reels/reel_1.mp4` 대신 **`shorts_v2/v2_1.mp4`**(1,397,480바이트 · 10초 · 1080x1920 · **오디오 트랙 포함**)를 사용했습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔습니다(캡차·SMS·이메일 코드 없었음, 비밀번호 변경 없음).
+  4. 웹 릴스 업로드에서 `shorts_v2/v2_1.mp4`를 원본 그대로 올리고(별도 음악 추가·트리밍 없음, 원본 오디오 유지), 4일차 캡션 + 공통 해시태그 10개를 **한 글자도 바꾸지 않고** 입력, **AI 레이블 추가 스위치 ON**으로 게시했습니다.
+     - 캡션: `Case 1: The Case of the Missing Socks 🧦 Count the socks, find the clues, crack the code! Counting 1-10 for kindergarten.`
+     - 해시태그: `#kindergartenmath #kindergartenteacher #kindergartenactivities #teachersofinstagram #homeschoolmom #mathcenters #printableworksheets #iteachk #prekactivities #dachshund`
+- 결과 주소(프로필/핀 URL):
+  - **4일차 릴스**: https://www.instagram.com/p/DgeA5V2hE4M/ — 2026-12-03 11:05 KST 게시, 프로필 게시물 **4개**, 게시물에 "AI 콘텐츠" 라벨 표시·오리지널 오디오 확인
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/
+  - 확인 스크린샷: `attachments/2026-12-03/비스킷_인스타_4일차_게시확인.png`(게시물: 영상·캡션·해시태그 10개·AI 콘텐츠 라벨)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글은 하지 않았고, 광고·유료 기능·카드 입력·`mailbox/` 외 파일 수정도 없습니다.
+  - 캡션 마지막 문장과 해시태그 사이 줄바꿈은 인스타 웹 편집기가 이번에도 같은 줄로 붙여 저장했습니다(3일차와 동일, 문구는 그대로).
+- 다음에 할 일:
+  - 12/4: **5일차 사진** `instagram/posts/post_1.png` (캡션: `Who took the socks? 🧦 Kindergarten counting practice with a story. Story + clue pages + secret code + answer keys.`)
+  - 12/5 6일차 릴스는 `shorts_v2/v2_2.mp4`, 이후 8·10·12·14·16일차도 shorts_v2 같은 번호 파일.
+
+---
+
 ## 보고 · 2026-12-02 13:35 · 지시 #001 (핀 6)
 - 한 일:
   1. `git pull`로 최신 확인(저장소 be20843, 이미 최신). `to_pickle.md`(새 지시 #012 포함)·`from_pickle.md`·`pins.txt`를 대조해 오늘(12/2) 11:30 핀 5가 끝난 것을 확인하고, 13:30 몫이 **핀 6(`pins/pin_5_case5.png`)**임을 확인했습니다(파일 1000x1500 PNG).
