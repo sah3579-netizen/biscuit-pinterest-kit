@@ -12,6 +12,33 @@
 
 ---
 
+## 보고 · 2026-12-04 13:40 · 지시 #003 (핀터레스트 2차 핀 2-02 게시)
+- 한 일:
+  1. `git pull`로 최신(변경 없음, 이미 up to date) 확인 후 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조해 12/4 오후 몫 = **핀 2-02**임을 확인했습니다(오전 몫 2-01은 11:38 게시 완료).
+  2. 파일 확인: `pins2/p2_1b_how.png` 484,900바이트 · **1000x1500 PNG**. 업로드 화면에서 "THE CASE OF THE MISSING SOCKS / READ·SOLVE·CRACK!" 이미지인 것을 확인했습니다.
+  3. 금고 `kr.pinterest.com`(`biscuitfriendslearn`, (이메일 비공개)) 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔습니다(2단계 인증 창 없음, 다른 계정 로그인 없음).
+  4. `pins2.txt` 핀 2-02의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고, 보드 **Kindergarten Math Printables**(공개)에 **Publish immediately**로 게시했습니다.
+     - Title(71자): `Counting 1-10 Kindergarten Math Mystery - The Case of the Missing Socks`
+     - Description(269자): 필드에 그대로 269자로 들어간 것을 확인(자동 변경 없음)
+     - Alt text(120자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: counting 1-10 kindergarten math mystery.` → 게시 후 Edit Pin에서 그대로 저장된 것 확인
+     - Link: `https://www.etsy.com/listing/4626658982` (핀 페이지 `Visit site, etsy.com`로 확인)
+  5. **"Mark as AI-Modified" ON**으로 게시 → 핀 이미지 왼쪽 아래에 **"AI modified" 라벨** 표시 확인. 같은 위치의 **"This Pin includes an AI-generated person"은 사람이 없는 이미지라 OFF**로 두었습니다(12/4 오전 보고의 질문 1과 같은 처리).
+  6. 게시 완료 창 `You created a Pin!` 확인 → 보드 페이지에서 **9 Pins**, 맨 앞이 이번 핀인 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **핀 2-02**: https://www.pinterest.com/pin/262616222020743944/ — 2026-12-04 13:36 KST 게시, 공개, 보드 Kindergarten Math Printables, AI modified 라벨 표시
+  - 보드(9 Pins): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-04/핀터레스트_2차핀2_게시확인.png`(핀 페이지: 이미지·AI modified 라벨·제목·설명), `핀터레스트_2차핀2_편집확인.png`(Edit Pin: 보드·제목·설명·링크·Alt text·AI-Modified ON), `핀터레스트_2차핀2_보드확인.png`(보드 9 Pins)
+  - 보드 화면 조회수(13:37 기준): 새 핀 0, 2-01은 노출 1, 기존 핀 1~7은 노출 3~10·저장 0·핀 클릭 0~1.
+- 막힌 점 / 질문:
+  - 없음. 게시·표시 모두 정상입니다.
+  - 지난 보고의 질문 2건("AI-generated person" ON 여부, 12/3 핀 7의 AI 라벨 소급 적용)은 아직 답이 없어 **지금은 지시대로**(사람 없음 → OFF, 핀 7은 그대로) 두었습니다.
+  - 광고(Promote)·유료 플랜·카드 입력·대량 팔로우·댓글, `mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/5 오전 회차: **핀 2-03** — `pins2/p2_1c_levels.png`(Title `Counting 1-10 Worksheets for Siblings - 3 Levels, 1 Math Mystery`, Link `https://www.etsy.com/listing/4626651073`), 같은 보드, AI-Modified ON.
+  - 이어서 12/5 2-04 … 12/13 2-19·2-20 순서(하루 2개).
+
+---
+
 ## 보고 · 2026-12-04 11:38 · 지시 #003 (핀터레스트 2차 핀 2-01 게시)
 - 한 일:
   1. `git pull`(7c657c1, 최신) 후 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조해 12/3에 핀 7까지 끝난 것을 확인하고, 12/4~12/13 `pins2.txt` 20개를 하루 2개씩 올리는 일정의 **첫 편(오전 몫)= 핀 2-01**임을 확인했습니다.
