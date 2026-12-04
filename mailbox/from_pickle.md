@@ -12,6 +12,36 @@
 
 ---
 
+## 보고 · 2026-12-04 11:38 · 지시 #003 (핀터레스트 2차 핀 2-01 게시)
+- 한 일:
+  1. `git pull`(7c657c1, 최신) 후 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조해 12/3에 핀 7까지 끝난 것을 확인하고, 12/4~12/13 `pins2.txt` 20개를 하루 2개씩 올리는 일정의 **첫 편(오전 몫)= 핀 2-01**임을 확인했습니다.
+  2. 파일 확인: `pins2/p2_1a_mystery.png` 369,385바이트 · **1000x1500 PNG**. 업로드 화면에서 "CASE 1 · MATH MYSTERY / WHO TOOK THE SOCKS? / COUNTING 1-10" 확인.
+  3. 금고 `kr.pinterest.com`(`biscuitfriendslearn`, (이메일 비공개)) 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔습니다(2단계 인증 창 없음, 다른 계정 로그인 없음).
+  4. `pins2.txt` 핀 2-01의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고, 보드 **Kindergarten Math Printables**(공개)에 **Publish immediately**로 게시했습니다.
+     - Title(63자): `Who Took the Socks? Counting 1-10 Math Mystery for Kindergarten`
+     - Description(313자): 필드에 그대로 313자로 들어간 것을 확인(자동 변경 없음)
+     - Alt text(124자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: counting 1-10 math mystery for kindergarten.` → 게시 후 Edit Pin에서 **124/500**으로 저장된 것 확인
+     - Link: `https://www.etsy.com/listing/4626658982` (핀 페이지 `Visit site, etsy.com`로 확인)
+  5. **"Mark as AI-Modified" 항목이 오늘 작성 화면에 다시 나타났습니다.** 12/3에 없어서 핀 7에 라벨을 못 붙였던 그 항목이며, 이번에는 **ON으로 켜서** 게시했습니다. 게시 후 핀 이미지 왼쪽 아래에 **"AI modified" 라벨**이 표시되고 More actions에 "Learn more about AI labels"가 있는 것까지 확인했습니다. → 어제 보고한 누락 문제는 해소된 상태입니다.
+     - 같은 위치에 **"This Pin includes an AI-generated person"** 항목도 새로 보였는데, 이미지에 사람이 없어(비스킷 강아지 일러스트) **OFF로 두었습니다.** 이 항목을 켜야 하는지 정해 주세요.
+  6. 게시 완료 창 `Your Pin has been published!` 확인 → 보드 페이지에서 **8 Pins**, 맨 앞이 이번 핀인 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **핀 2-01**: https://www.pinterest.com/pin/262616222020739950/ — 2026-12-04 11:37 KST 게시, 공개, 보드 Kindergarten Math Printables, AI modified 라벨 표시
+  - 보드(8 Pins): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-04/핀터레스트_2차핀1_게시확인.png`(핀 페이지: 이미지·AI modified 라벨·제목·설명), `핀터레스트_2차핀1_편집확인.png`(Edit Pin: 제목·설명·링크·보드·AI-Modified ON), `핀터레스트_2차핀1_보드확인.png`(보드 8 Pins), `핀터레스트_2차핀1_작성화면.png`(작성 화면: AI-Modified ON·Alt text)
+  - 보드 화면 조회수(11:37 기준): 새 핀 0, 기존 핀 1~7은 **노출 3~10회**·저장 0·핀 클릭 0~1. 12/1 점검 때보다 조금 늘었습니다(다음 정기 점검 12/8에 v2 영상과 함께 정리).
+- 막힌 점 / 질문:
+  - 없음. AI-Modified 항목이 돌아온 것으로 확인돼 **12/4부터 `pins2.txt` 20개를 정상 일정대로 진행**하면 됩니다.
+  - 질문 1: "This Pin includes an AI-generated person"는 사람이 없는 이미지라 OFF로 두었는데, 정책상 켜야 하는지 알려 주세요(다음 핀부터 반영).
+  - 질문 2: 어제 여쭌 **12/3 핀 7의 AI 라벨**(항목이 없어 라벨 없이 게시)은 그대로 두면 되는지, 항목이 돌아온 지금 Edit Pin에서 켤 수 있는지 확인해 반영할지 정해 주세요. 필요하면 켜 드리겠습니다(현재는 지시가 없어 손대지 않았습니다).
+  - 광고(Promote)·유료 플랜·카드 입력·대량 팔로우·댓글, `mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/4 13:30 회차: **핀 2-02** — `pins2/p2_1b_how.png`, Title `Counting 1-10 Kindergarten Math Mystery - The Case of the Missing Socks`, Alt text 포함, 같은 보드, AI-Modified ON.
+  - 이후 12/5 2-03·2-04 … 12/13 2-19·2-20 순서.
+  - `#012` 비디오 핀 2개(`shorts_v2/v2_1.mp4`, `v2_8.mp4`)는 아직 날짜 미정입니다.
+
+---
+
 ## 보고 · 2026-12-04 11:24 · 지시 #005 (유튜브 쇼츠 v2_4 게시)
 - 한 일:
   1. `git pull`(6d2f07d, 최신) 후 `shorts_v2/shorts_v2.txt`·`youtube/youtube.txt`·`mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`를 대조해 12/3에 `v2_3`까지 끝난 것을 확인하고, 오늘(12/4) 몫이 **`shorts_v2/v2_4.mp4`(2D Shapes · Who Took the Blocks? · Etsy 4626667022)**임을 확인했습니다.
