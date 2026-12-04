@@ -12,6 +12,38 @@
 
 ---
 
+## 보고 · 2026-12-04 11:12 · 지시 #002 (인스타 5일차 사진 게시 + 조회수 점검)
+- 한 일:
+  1. `git pull`(71be67b, 최신) 후 `instagram/instagram.txt`·`shorts_v2/shorts_v2.txt`·`mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`를 대조해 12/3 4일차 릴스까지 끝난 것을 확인하고, 오늘(12/4)은 **5일차 사진** 차례임을 확인했습니다.
+  2. 파일 확인: `instagram/posts/post_1.png` 732,305바이트 · **1080x1350 PNG**(4:5). 업로드 화면에서 "BISCUIT MATH MYSTERIES · THE CASE OF THE MISSING SOCKS · COUNTING 1-10" 확인.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔습니다(캡차·SMS·이메일 코드 없음, 비밀번호 변경 없음). 오전 9시대에 페이지 로딩이 멈추던 문제는 이번엔 없었습니다.
+  4. **5일차 게시**: 사진을 원본 비율(4:5)로 잘라 올리고, 5일차 캡션 + 공통 해시태그 10개를 **한 글자도 바꾸지 않고** 입력, **AI 레이블 스위치 ON**으로 게시했습니다.
+     - 캡션: `Who took the socks? 🧦 Kindergarten counting practice with a story. Story + clue pages + secret code + answer keys.`
+     - 해시태그: `#kindergartenmath #kindergartenteacher #kindergartenactivities #teachersofinstagram #homeschoolmom #mathcenters #printableworksheets #iteachk #prekactivities #dachshund` (10개)
+  5. **기존 게시물 조회수 점검**(사용자 요청): 각 게시물의 `인사이트 보기`에서 조회수를 직접 확인했습니다.
+     | 회차 | 게시물 | 조회수 | 조회한 계정 | 좋아요 | 댓글 | 저장 | 공유 |
+     |---|---|---|---|---|---|---|---|
+     | 1일차 11/30 | 사진 post_7_free | 2 | 2 | 0 | 0 | 0 | 0 |
+     | 2일차 12/1 | 릴스 reel_7 | 5 | 5 | 0 | 0 | 0 | 0 |
+     | 3일차 12/2 | 사진 post_0 | 1 | 1 | 0 | 0 | 0 | 0 |
+     | 4일차 12/3 | 릴스 v2_1 | 2 | 2 | 0 | 0 | 0 | 0 |
+     - 4편 모두 **팔로워 0% / 팔로워가 아닌 사람 100%**. 프로필 활동은 0~2.
+     - 계정: 게시물 5 · 팔로워 0 · 팔로우 8.
+     - 12/1 점검(reel_7 4회·post_7_free 1회) 대비 각 1~2회 증가.
+- 결과 주소(프로필/핀 URL):
+  - **5일차 게시물**: https://www.instagram.com/p/DggmUOApnfV/ — 2026-12-04 11:10 KST 게시, 프로필 게시물 **5개**, 게시물에 "AI 콘텐츠" 라벨 표시
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/
+  - 확인 스크린샷: `attachments/2026-12-04/비스킷_인스타_5일차_게시확인.png`(게시물: 이미지·캡션·해시태그 10개·AI 콘텐츠 라벨)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글은 하지 않았고, 광고·유료 기능·카드 입력·`mailbox/` 외 파일 수정도 없습니다.
+  - 캡션 마지막 문장과 해시태그 사이 줄바꿈은 이번에도 인스타 웹 편집기가 붙여 저장했습니다(3·4일차와 동일, 문구는 그대로). `Enter`로 줄바꿈을 넣어도 다음 입력에서 사라졌습니다.
+  - 조회수가 4일간 총 10회 수준이고 팔로워가 아직 0입니다. 이대로 하루 1편씩 계속 올릴지, 아니면 노출을 늘릴 방법(릴스 비중 늘리기·해시태그 교체·교사 DM 이어가기)을 함께 볼지는 정해 주시면 반영하겠습니다.
+- 다음에 할 일:
+  - 12/5: **6일차 릴스** — `shorts_v2/v2_2.mp4`(배경음 포함), 캡션 `Case 2: The Slipper Snatcher 🥿 Addition within 10, solved by little detectives.` + 공통 해시태그 10개, AI 라벨 ON.
+  - 이후 8·10·12·14·16일차 릴스도 `shorts_v2` 같은 번호 파일 사용.
+
+---
+
 ## 보고 · 2026-12-03 11:40 · 지시 #001 (핀 7 · 1차 7개 완료)
 - 한 일:
   1. `git pull`(099934c) 후 `to_pickle.md`(#013·#012)·`from_pickle.md`·`pins.txt`를 대조해 12/2에 핀 5·6이 끝난 것을 확인하고, 오늘(12/3) 몫이 **핀 7(`pins/pin_6_case6.png`)**임을 확인했습니다. 1차 세트(핀 1~7)의 마지막 편입니다.
