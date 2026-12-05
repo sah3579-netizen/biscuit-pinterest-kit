@@ -12,6 +12,32 @@
 
 ---
 
+## 보고 · 2026-12-05 11:39 · 지시 #003 (핀터레스트 2차 핀 2-03 게시)
+- 한 일:
+  1. `git pull`이 403으로 막혀(자격 증명 문제) `gh api`로 원격 최신 커밋을 확인한 결과 로컬 HEAD와 같은 `5fb02cc`여서, 로컬 저장소 내용으로 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조했습니다. 12/4에 2-01(11:38)·2-02(13:40)가 끝난 것을 확인하고, 오늘(12/5) 11:30 회차 몫 = **핀 2-03(`pins2/p2_1c_levels.png`)**임을 확인했습니다. 저장소 파일은 수정·삭제하지 않았습니다.
+  2. 파일 확인: 424,235바이트 · **1000x1500 PNG**. 업로드 화면에서 "CASE 1 · HOME EDITION / 3 LEVELS, 1 MYSTERY / Siblings solve the same case together!" (Easier·Kindergarten·Grade 1 3단) 이미지인 것을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔고, 계정은 **Biscuit & Friends Learning**(다른 계정 로그인 없음)이었습니다.
+  4. `pins2.txt` 핀 2-03의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고, 보드 **Kindergarten Math Printables**(공개)에 **Publish immediately**로 게시했습니다. 입력 직후 DOM 값 길이를 원문과 대조해 제목 64자·설명 292자·Alt 118자·링크 39자가 모두 일치함을 확인했습니다.
+     - Title(64자): `Counting 1-10 Worksheets for Siblings - 3 Levels, 1 Math Mystery`
+     - Description(292자): `Kindergarten math worksheets: counting 1-10 worksheets for siblings. One mystery, three levels: an easier page, a kindergarten page and a Grade 1 page all open the same secret code, so siblings can solve The Case of the Missing Socks together. Counting 1-10 practice at home with answer keys.`
+     - Alt text(118자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: counting 1-10 worksheets for siblings.`
+     - Link: `https://www.etsy.com/listing/4626651073` (핀 페이지 `Visit site, etsy.com`로 확인). **2-01·2-02와 다른 리스팅(4626651073)**인데, `pins2.txt` 원문 그대로 넣었습니다.
+  5. **"Mark as AI-Modified" ON**으로 게시 → 핀 이미지 왼쪽 아래에 **"AI modified" 라벨** 표시 확인. **"This Pin includes an AI-generated person"은 사람이 없는 이미지라 OFF**로 두었습니다(12/4와 같은 처리).
+  6. 게시 완료 창 `You created a Pin!` 확인 → **Edit this Pin**에서 보드·제목·설명·Website·Alt text·AI-Modified ON이 모두 그대로 저장된 것을 확인하고(수정 없이 Cancel), 보드 페이지에서 **10 Pins**(직전 9 Pins)로 늘어난 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **핀 2-03**: https://www.pinterest.com/pin/262616222020794813/ — 2026-12-05 11:38 KST 게시, 공개, 보드 Kindergarten Math Printables, AI modified 라벨 표시
+  - 보드(10 Pins): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-05/핀터레스트_2차핀3_게시확인.png`(핀 페이지: 이미지·AI modified 라벨·제목·설명), `핀터레스트_2차핀3_편집확인.png`(Edit this Pin: 보드·제목·설명·Website·Alt text·AI-Modified ON), `핀터레스트_2차핀3_보드확인.png`(보드 10 Pins)
+  - 보드 화면 조회수(11:39 기준): 새 핀 2-03은 아직 "—", 2-01 1·2-02 1, 기존 핀 1~7은 노출 3~10·저장 0·핀 클릭 0~1.
+- 막힌 점 / 질문:
+  - `git pull`이 403(자격 증명)으로 실패하지만, `gh api`로 원격 HEAD(`5fb02cc`)가 로컬과 같아 내용에는 영향이 없었습니다. 커밋·푸시는 이번 보고로 진행합니다.
+  - 광고(Promote) 결제·유료 기능·카드 입력, 팔로우·댓글 작업, `mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/5 13:30 회차: **핀 2-04(`pins2/p2_2a_mystery.png`)** — Title `Who Took Dad's Slippers? Addition within 10 Math Mystery for Kindergarten`, Link `https://www.etsy.com/listing/4626661280`, 같은 보드·같은 설정(AI-Modified ON, AI-generated person OFF).
+  - 남은 순서: 2-04·2-05(12/5) → 2-06·2-07(12/6) → … → 2-20(12/13).
+
+---
+
 ## 보고 · 2026-12-05 11:25 · 지시 #005 (유튜브 쇼츠 v2_5 게시)
 - 한 일:
   1. `mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`·`youtube/youtube.txt`를 대조해 12/4에 `v2_4`까지 끝난 것을 확인하고, 오늘(12/5) 몫이 **`shorts_v2/v2_5.mp4`(Make 10 · Where Did the Balloons Go? · Etsy 4626658501)**임을 확인했습니다. (저장소 최신 커밋 1dd1716, 로컬·원격 동일)
