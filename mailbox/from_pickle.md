@@ -12,6 +12,32 @@
 
 ---
 
+## 보고 · 2026-12-05 11:25 · 지시 #005 (유튜브 쇼츠 v2_5 게시)
+- 한 일:
+  1. `mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`·`youtube/youtube.txt`를 대조해 12/4에 `v2_4`까지 끝난 것을 확인하고, 오늘(12/5) 몫이 **`shorts_v2/v2_5.mp4`(Make 10 · Where Did the Balloons Go? · Etsy 4626658501)**임을 확인했습니다. (저장소 최신 커밋 1dd1716, 로컬·원격 동일)
+  2. 파일 확인: 1,285,286바이트 · 10.0초 · 1080x1920 · **오디오 트랙(mp4a) 포함** → 배경음 들어간 원본 그대로 업로드했습니다.
+  3. 금고 `google.com` 세션이 유지되어 추가 인증 없이 YouTube Studio에 들어갔고, **Biscuit & Friends Learning (`@biscuitfriendslearn`, `UCVXEUJp6f8rJffn0l7HV11g`) 채널로 전환된 상태**에서 업로드했습니다(로그아웃·계정 변경 없음).
+  4. 입력값(원문 그대로):
+     - 제목(92자): `Make 10 Math Mystery for Kindergarten | Where Did the Balloons Go? #shorts #kindergartenmath`
+     - 설명(285자, 4줄): `Kindergarten make 10 math mystery with printable worksheets. #shorts #kindergartenmath` / `The party balloons are gone! Make-10 clues lead to the secret code.` / `Printable PDF: https://www.etsy.com/listing/4626658501` / `#kindergartenmath #mathforkids #homeschool #kindergartenteacher #printables`
+       → 게시 후 세부정보에 285/5000으로 표시되어 한 글자도 바뀌지 않은 것을 확인했습니다.
+     - 아동용 **아니요** · AI 사용 **예** · 유료 프로모션 **아니요** · 카테고리 **교육** · 재생목록 **Kindergarten Math Mysteries | Counting, Addition, Subtraction & Shapes Shorts**(PLRuyEt86YoB0) · 공개
+     - 게시 후 세부정보 화면에서 위 설정이 모두 그대로 남아 있는 것을 다시 확인했습니다.
+  5. **게시**: 게시 완료 창에 `게시 날짜: 2026. 12. 5.` 표시.
+  6. **Etsy 링크 댓글 1개** — `@biscuitfriendslearn` 계정으로 `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 고정은 못 하고 일반 댓글)
+  7. 재생목록 페이지에서 **동영상 6개**로 늘고 맨 위가 이번 영상인 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **오늘 쇼츠**: https://youtube.com/shorts/enTWCyzx5Wc — 2026-12-05 11:23 KST 게시, 공개
+  - 재생목록(6편): https://www.youtube.com/playlist?list=PLRuyEt86YoB0
+  - 확인 스크린샷: `attachments/2026-12-05/비스킷_유튜브_쇼츠_게시확인.png`(게시 완료 창), `비스킷_유튜브_v2_5_댓글확인.png`(영상 화면: 제목·설명·댓글 1건), `비스킷_유튜브_재생목록_6편.png`, `비스킷_유튜브_v2_5_세부정보.png`(세부정보: 재생목록·아동용 아니요·공개)
+- 막힌 점 / 질문:
+  - 없음. 전화번호 인증 전이라 설명란 링크가 클릭되지 않고 댓글 고정도 못 하는 상태는 지난번과 같습니다. 광고·유료 기능·카드 입력, `mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/6: **`shorts_v2/v2_6.mp4`** — `Teen Numbers 11-19 Math Mystery for Kindergarten | The Birthday Surprise #shorts #kindergartenmath`, 설명은 `shorts_v2.txt` v2_6 그대로, 같은 설정으로 게시.
+  - 남은 순서: v2_6(12/6) → v2_7(12/7) → v2_8(12/8).
+
+---
+
 ## 보고 · 2026-12-05 11:09 · 지시 #002 (인스타 6일차 릴스 게시)
 - 한 일:
   1. `git pull`(이미 최신) 후 `instagram/instagram.txt`·`shorts_v2/shorts_v2.txt`·`mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`를 대조해 12/4 5일차 사진까지 끝난 것을 확인하고, 오늘(12/5)은 **6일차 릴스** 차례임을 확인했습니다.
