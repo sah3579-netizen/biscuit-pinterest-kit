@@ -12,6 +12,29 @@
 
 ---
 
+## 보고 · 2026-12-05 11:09 · 지시 #002 (인스타 6일차 릴스 게시)
+- 한 일:
+  1. `git pull`(이미 최신) 후 `instagram/instagram.txt`·`shorts_v2/shorts_v2.txt`·`mailbox/to_pickle.md`(#013·#012)·`from_pickle.md`를 대조해 12/4 5일차 사진까지 끝난 것을 확인하고, 오늘(12/5)은 **6일차 릴스** 차례임을 확인했습니다.
+  2. `#012` 지시대로 `instagram/reels/reel_2.mp4` 대신 **`shorts_v2/v2_2.mp4`**(1,332,617바이트 · 10초 · 1080x1920 · **오디오 트랙 포함** → 배경음 들어간 원본 그대로 업로드)를 사용했습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔습니다(캡차·SMS·이메일 코드 없음, 비밀번호 변경 없음).
+  4. 웹에서 v2_2.mp4를 원본 비율(9:16) 그대로 올리고(별도 음악 추가·트리밍 없음, 원본 오디오 유지·음소거 아님), 6일차 캡션 + 공통 해시태그 10개를 **한 글자도 바꾸지 않고** 입력, **AI 레이블 추가 스위치 ON**으로 릴스로 게시했습니다.
+     - 캡션: `Case 2: The Slipper Snatcher 🥿 Addition within 10, solved by little detectives.`
+     - 해시태그: `#kindergartenmath #kindergartenteacher #kindergartenactivities #teachersofinstagram #homeschoolmom #mathcenters #printableworksheets #iteachk #prekactivities #dachshund` (10개)
+  5. 게시 완료 창 `릴스가 공유되었습니다` 확인 후 프로필에서 게시물 **6개**, 맨 앞이 이번 릴스인 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **6일차 릴스**: https://www.instagram.com/p/DgjK3LFtVdr/ — 2026-12-05 11:07 KST 게시, 프로필 게시물 **6개**, 게시물에 "AI 콘텐츠" 라벨 표시·오리지널 오디오 확인, 캡션·해시태그 10개 원문 그대로
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/ (게시물 6 · 팔로워 0 · 팔로우 8)
+  - 확인 스크린샷: `attachments/2026-12-05/비스킷_인스타_6일차_게시확인.png`(게시물: 영상·캡션·해시태그 10개·AI 콘텐츠 라벨)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글은 하지 않았고, 광고·유료 기능·카드 입력·`mailbox/` 외 파일 수정도 없습니다.
+  - 캡션 마지막 문장과 해시태그 사이 줄바꿈은 인스타 웹 편집기가 이번에도 같은 줄로 붙여 저장했습니다(3·4·5일차와 동일, 문구는 그대로).
+  - 5일차 보고에서 여쭌 노출 관련 질문(하루 1편 유지 vs 릴스 비중·해시태그 조정)은 아직 답이 없어 지시대로 계속 진행했습니다.
+- 다음에 할 일:
+  - 12/6: **7일차 사진** `instagram/posts/post_2.png` — 캡션 `Dad's slippers are gone! 🥿 Kids solve addition within 10 clues to find them. 3 levels + answer keys.` + 공통 해시태그 10개, AI 라벨 ON.
+  - 이후 8·10·12·14·16일차 릴스는 `shorts_v2` 같은 번호 파일(v2_3·v2_4·v2_5·v2_6·v2_7), 17일차 v2_8.
+
+---
+
 ## 보고 · 2026-12-04 13:40 · 지시 #003 (핀터레스트 2차 핀 2-02 게시)
 - 한 일:
   1. `git pull`로 최신(변경 없음, 이미 up to date) 확인 후 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조해 12/4 오후 몫 = **핀 2-02**임을 확인했습니다(오전 몫 2-01은 11:38 게시 완료).
