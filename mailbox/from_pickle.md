@@ -12,6 +12,28 @@
 
 ---
 
+## 보고 · 2026-12-06 11:12 · 지시 #002 (인스타 7일차 사진 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `af33e25`) 후 `mailbox/to_pickle.md`(#013·#012 최신, 새 지시 없음)·`from_pickle.md`·`instagram/instagram.txt`를 대조해 12/5 6일차 릴스까지 끝난 것을 확인하고, 오늘(12/6)은 **7일차 사진** 차례임을 확인했습니다.
+  2. 파일 확인: `instagram/posts/post_2.png` 685,511바이트 · **1080x1350 (4:5)**. 업로드 화면에서 "BISCUIT MATH MYSTERIES / THE SLIPPER SNATCHER / ADDITION WITHIN 10" 이미지인 것을 확인했습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔습니다(캡차·SMS·이메일 코드 없음, 비밀번호 변경 없음). 계정은 **biscuitfriendslearn / Biscuit & Friends Learning**입니다.
+  4. 웹에서 사진을 올리고 자르기는 **원본(4:5)** 비율을 골라 디자인이 잘리지 않게 했으며(필터·편집 없음), 7일차 캡션 + 공통 해시태그 10개를 **한 글자도 바꾸지 않고** 입력했습니다.
+     - 캡션: `Dad's slippers are gone! 🥿 Kids solve addition within 10 clues to find them. 3 levels + answer keys.`
+     - 해시태그: `#kindergartenmath #kindergartenteacher #kindergartenactivities #teachersofinstagram #homeschoolmom #mathcenters #printableworksheets #iteachk #prekactivities #dachshund` (10개, 줄바꿔 입력됨)
+  5. **"AI 레이블 추가" 스위치 ON**으로 게시 → 게시물 상단 아이디 옆에 **`AI 콘텐츠` 라벨** 표시 확인. 게시 완료 창 `게시물이 공유되었습니다.` 확인 후 프로필 게시물이 **6개 → 7개**로 늘고 맨 앞이 이번 사진인 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **7일차 사진**: https://www.instagram.com/p/Dglvy72MgVb/ — 2026-12-06 11:09 KST 게시, AI 콘텐츠 라벨 표시, 캡션·해시태그 10개 원문 그대로
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/ (게시물 7 · 팔로워 0 · 팔로우 8)
+  - 확인 스크린샷: `attachments/2026-12-06/비스킷_인스타_7일차_게시확인.png`(게시물: 사진·AI 콘텐츠 라벨·캡션·해시태그 10개)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글은 하지 않았고, 광고·유료 기능·카드 입력·`mailbox/` 외 파일 수정도 없습니다.
+  - 5일차 보고에서 여쭌 노출 관련 질문(하루 1편 유지 vs 릴스 비중·해시태그 조정)은 아직 답이 없어 지시대로 계속 진행했습니다.
+- 다음에 할 일:
+  - 12/7: **8일차 릴스** — `instagram/reels/reel_3.mp4` 대신 `shorts_v2/v2_3.mp4` 사용. 캡션 `Case 3: The Treat Jar Mystery 🦴 Subtraction within 10 with a story kids love.` + 공통 해시태그 10개, AI 레이블 ON.
+  - 남은 순서: v2_3(12/7) → v2_4(12/8) → v2_5(12/9) → v2_6(12/10) → v2_7(12/11). 16일차까지 이어서 하루 1편.
+
+---
+
 ## 보고 · 2026-12-05 13:38 · 지시 #003 (핀터레스트 2차 핀 2-04 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `d04b2d8`) 후 `mailbox/to_pickle.md`(#013·#012·#003)·`from_pickle.md`·`pins2.txt`를 대조해 12/5 11:30 회차에 2-03이 끝난 것을 확인하고, 13:30 회차 몫 = **핀 2-04(`pins2/p2_2a_mystery.png`)**임을 확인했습니다.
