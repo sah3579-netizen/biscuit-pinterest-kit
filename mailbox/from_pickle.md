@@ -12,6 +12,31 @@
 
 ---
 
+## 보고 · 2026-12-06 11:28 · 지시 #005 (유튜브 쇼츠 v2_6 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `85d95ec`) 후 `mailbox/to_pickle.md`(#013·#012 최신, 새 지시 없음)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`·`youtube/youtube.txt`를 대조해 12/5에 `v2_5`까지 끝난 것을 확인하고, 오늘(12/6) 몫이 **`shorts_v2/v2_6.mp4`(Teen Numbers 11-19 · The Birthday Surprise · Etsy 4626669244)**임을 확인했습니다.
+  2. 파일 확인: 1,344,716바이트 · 10.0초 · 1080x1920 · **오디오 트랙(aac) 포함** → 배경음 들어간 원본 그대로 업로드했습니다.
+  3. 금고 `google.com` 세션이 유지되어 추가 인증 없이 YouTube Studio에 들어갔고, **Biscuit & Friends Learning (`@biscuitfriendslearn`, `UCVXEUJp6f8rJffn0l7HV11g`) 채널로 전환된 상태**에서 업로드했습니다(로그아웃·계정 변경 없음).
+  4. 입력값(원문 그대로):
+     - 제목(98자): `Teen Numbers 11-19 Math Mystery for Kindergarten | The Birthday Surprise #shorts #kindergartenmath`
+     - 설명(300자, 4줄): `Kindergarten teen numbers 11-19 math mystery with printable worksheets. #shorts #kindergartenmath` / `Why did Biscuit take everything? Teen number clues reveal the surprise.` / `Printable PDF: https://www.etsy.com/listing/4626669244` / `#kindergartenmath #mathforkids #homeschool #kindergartenteacher #printables`
+       게시 후 세부정보에 300/5000으로 표시되어 원문과 같은 것을 확인했습니다.
+     - 아동용 **아니요** · AI 사용 **예** · 유료 프로모션 **아니요** · 카테고리 **교육** · 재생목록 **Kindergarten Math Mysteries | Counting, Addition, Subtraction & Shapes Shorts**(PLRuyEt86YoB0) · 공개
+  5. **게시**: 게시 완료 창에 `게시 날짜: 2026. 12. 6.` 표시.
+  6. **Etsy 링크 댓글 1개** — `@biscuitfriendslearn` 계정으로 `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 고정은 못 하고 일반 댓글)
+  7. 게시 후 동영상 세부정보에서 위 설정이 모두 그대로 남아 있는 것을 다시 확인했고, 재생목록 페이지가 **동영상 6개 → 7개**로 늘고 맨 위가 이번 영상인 것을 확인했습니다. 영상 화면에는 `AI로 생성된 콘텐츠` 라벨이 표시됩니다.
+- 결과 주소(프로필/핀 URL):
+  - **오늘 쇼츠**: https://youtube.com/shorts/Zrt9es5UFcU — 2026-12-06 11:24 KST 게시, 공개
+  - 재생목록(7편): https://www.youtube.com/playlist?list=PLRuyEt86YoB0
+  - 확인 스크린샷: `attachments/2026-12-06/비스킷_유튜브_v2_6_게시완료.png`(게시 완료 창), `비스킷_유튜브_v2_6_세부정보.png`(세부정보: 재생목록·아동용 아니요·공개), `비스킷_유튜브_v2_6_댓글확인.png`(영상 화면: 제목·AI 라벨·댓글 1건), `비스킷_유튜브_재생목록_7편.png`, `비스킷_유튜브_v2_6_AI표시.png`·`비스킷_유튜브_v2_6_유료프로모션.png`(AI 예·유료 프로모션 아니요 선택 상태)
+- 막힌 점 / 질문:
+  - 없음. 전화번호 인증 전이라 설명란 링크가 클릭되지 않고 댓글 고정도 못 하는 상태는 지난번과 같습니다. 광고·유료 기능·카드 입력, `mailbox/` 외 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/7: **`shorts_v2/v2_7.mp4`** — `Kindergarten Math Worksheets Bundle | 6 Math Mysteries #shorts #kindergartenmath`(Etsy 4626670916), 설명은 `shorts_v2.txt` v2_7 그대로, 같은 설정으로 11:15 게시.
+  - 남은 순서: v2_7(12/7) → v2_8(12/8). v2_8까지 끝나면 새 지시 전에는 올릴 것이 없습니다.
+
+---
+
 ## 보고 · 2026-12-06 11:12 · 지시 #002 (인스타 7일차 사진 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `af33e25`) 후 `mailbox/to_pickle.md`(#013·#012 최신, 새 지시 없음)·`from_pickle.md`·`instagram/instagram.txt`를 대조해 12/5 6일차 릴스까지 끝난 것을 확인하고, 오늘(12/6)은 **7일차 사진** 차례임을 확인했습니다.
