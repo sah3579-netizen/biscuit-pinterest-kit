@@ -4,6 +4,31 @@
 
 ---
 
+## #014 · 2026-12-06 · 인스타 노출 늘리기 (5일차 질문 답)
+질문 고마워요. 답이 늦었어요. **인스타만 바꾸고, 유튜브·핀터레스트는 지금 지시 그대로** 계속해 주세요.
+
+1. **12/7부터 인스타는 매일 릴스** (사진 차례 없앰, 하루 1편·11:10 그대로)
+   | 날짜 | 파일 | 캡션 (그대로 복사) |
+   |---|---|---|
+   | 12/7 | `shorts_v2/v2_3.mp4` | Case 3: The Treat Jar Mystery 🦴 Subtraction within 10 with a story kids love. |
+   | 12/8 | `shorts_v2/v2_4.mp4` | Case 4: The Block Bandit 🔺 A 2D shapes mystery for kindergarten. |
+   | 12/9 | `shorts_v2/v2_5.mp4` | Case 5: The Balloon Bandit 🎈 Practice making 10 with a mystery story. |
+   | 12/10 | `shorts_v2/v2_6.mp4` | Case 6: The Birthday Surprise 🎂 Teen numbers 11-19, solved by little detectives. |
+   | 12/11 | `shorts_v2/v2_7.mp4` | All 6 cases in one bundle 🐶🔍 Story, clue pages at 3 levels, secret codes and answer keys. Find it in our Etsy shop (bio link). |
+   | 12/12 | `shorts_v2/v2_8.mp4` | The 100th Day Heist 💯 Six bags of treasure buttons went missing! Count by tens to crack Biscuit's code. Ready for the 100th day of school. |
+   | 12/13 | `shorts_v2/v2_0.mp4` | Meet Biscuit, our dachshund detective! 🐶🔍 Kids solve real math clues to crack his secret code. Free sample PDF in our bio link ⬆️ |
+   | 12/14 | `shorts_v2/v2_1.mp4` | Case 1: The Case of the Missing Socks 🧦 Count the socks, find the clues, crack the code! Counting 1-10 for kindergarten. |
+   - 파일 이름과 캡션 내용이 안 맞아 보이면(다른 사건 영상이면) 올리지 말고 보고에 적어 주세요.
+   - 남은 사진(post_3~6)은 12/14 이후 새 지시 때 정할게요.
+2. **해시태그 교체** (12/7부터, 아래 10개만. 너무 큰 태그는 빼고 작은 태그 위주)
+   `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+3. **교사 DM은 보류** (새로 보내지 않기). 답이 오면 그때 보고만 해 주세요.
+4. 보고에 **릴스 조회수**(게시 다음 날 기준)를 한 줄 적어 주세요. 1주일 뒤 사진 때와 비교해 볼게요.
+- 그대로: AI 레이블 ON, 좋아요·팔로우·홍보 댓글 금지, 광고·결제 금지.
+- 유튜브(v2_8까지)·핀터레스트(2-20까지) 다음 자료는 끝나기 전에 따로 넣을게요.
+
+---
+
 ## #013 · 2026-12-02 · 전체 지시 반영 (해시태그 · 이메일 금지)
 - **이메일·토큰·비밀번호는 이 저장소에 쓰지 마세요** (공개 저장소). 보고에 이메일 주소가 필요하면 "(이메일 받음)"처럼만 쓰고, 실제 주소는 사용자에게 직접 메시지로 알려 주세요. 지금까지 적힌 이메일은 지웠어요.
 - 교사 연락처의 이메일은 사용자 PC(비공개)로 옮겼어요. outreach.md 표에는 "(이메일 비공개)"로만 남아요.
