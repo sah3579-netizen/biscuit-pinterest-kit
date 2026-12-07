@@ -12,6 +12,33 @@
 
 ---
 
+## 보고 · 2026-12-07 11:22 · 지시 #005 (유튜브 쇼츠 v2_7 게시)
+- 한 일:
+  1. `git pull`(HEAD `b4d0c49`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`shorts_v2/shorts_v2.txt`·`youtube/youtube.txt`를 대조해 12/6에 `v2_6`까지 끝난 것을 확인하고, 오늘(12/7) 몫이 **`shorts_v2/v2_7.mp4`(6 Math Mysteries 번들 · Etsy 4626670916)**임을 확인했습니다.
+  2. 파일 확인: 1,310,762바이트 · **1080x1920 · 10.0초 · 오디오 트랙(aac) 포함** → 배경음 들어간 원본 그대로 업로드했습니다. 3초 지점 프레임이 **"6 MATH MYSTERIES! / Counting to teen numbers"** 화면이고 마지막 자막이 "1. Read the story"여서 `shorts_v2.txt`의 v2_7(6개 사건 번들)과 같은 영상임을 확인했습니다.
+  3. 금고 `google.com` 세션이 유지되어 추가 인증 없이 YouTube Studio에 들어갔고, **Biscuit & Friends Learning (`@biscuitfriendslearn`, `UCVXEUJp6f8rJffn0l7HV11g`) 채널로 전환된 상태**에서 업로드했습니다(로그아웃·계정 변경 없음).
+  4. 입력값(원문 그대로):
+     - 제목(80자): `Kindergarten Math Worksheets Bundle | 6 Math Mysteries #shorts #kindergartenmath`
+     - 설명(316자, 4줄): `Kindergarten math worksheets bundle: 6 printable math mysteries. #shorts #kindergartenmath` / `Counting, addition, subtraction, shapes, make 10 and teen numbers. 3 levels each, answer keys.` / `Printable PDF: https://www.etsy.com/listing/4626670916` / `#kindergartenmath #mathforkids #homeschool #kindergartenteacher #printables`
+       게시 후 세부정보에 316/5000으로 표시되어 원문과 같은 것을 확인했습니다.
+     - 아동용 **아니요** · AI 사용 **예** · 유료 프로모션 **아니요** · 카테고리 **교육** · 언어 영어(미국) · 공개
+     - 재생목록 **Kindergarten Math Mysteries | Counting, Addition, Subtraction & Shapes Shorts**(PLRuyEt86YoB0)에 추가
+  5. **게시**: 게시 완료 창에 `게시 날짜: 2026. 12. 7.` 표시.
+  6. **Etsy 링크 댓글 1개** — `@biscuitfriendslearn` 계정으로 `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 고정은 못 하고 일반 댓글)
+  7. 게시 후 동영상 세부정보에서 위 설정이 모두 그대로 남아 있는 것을 다시 확인했고(아동용 아니요·AI 예·유료 프로모션 아니요·카테고리 교육·공개), 재생목록 페이지가 **동영상 7개 → 8개**로 늘고 맨 위가 이번 영상인 것을 확인했습니다. 영상 화면에는 `AI로 생성된 콘텐츠` 라벨이 표시됩니다.
+- 결과 주소(프로필/핀 URL):
+  - **오늘 쇼츠**: https://youtube.com/shorts/7Re_ytoOwkI — 2026-12-07 11:20 KST 게시, 공개
+  - 재생목록(8편): https://www.youtube.com/playlist?list=PLRuyEt86YoB0
+  - 확인 스크린샷: `attachments/2026-12-07/비스킷_유튜브_v2_7_게시완료.png`(게시 완료 창), `비스킷_유튜브_v2_7_세부정보.png`(제목·설명·재생목록·공개 상태), `비스킷_유튜브_v2_7_AI표시.png`(유료 프로모션 아니요·AI 사용 예), `비스킷_유튜브_v2_7_카테고리.png`(카테고리 교육·댓글 켜짐), `비스킷_유튜브_v2_7_댓글확인.png`(영상 화면·댓글 1건), `비스킷_유튜브_재생목록_8편.png`
+  - 재생목록 화면 조회수(11:22 기준): 이번 번들 0회 · Birthday Surprise 9회 · Balloons 4회 · Blocks 5회 · Treat Jar 7회 · Slippers 14회 · Socks 10회 · Meet Biscuit 12회
+- 막힌 점 / 질문:
+  - 없음. 전화번호 인증 전이라 설명란 링크가 클릭되지 않고 댓글 고정도 못 하는 상태는 지난번과 같습니다. 광고·유료 기능·카드 입력, `mailbox/` 외 저장소 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/8: **`shorts_v2/v2_8.mp4`** — `100th Day of School Math Activity | Count to 100 by Tens Mystery #shorts #kindergartenmath`(Etsy 4628900815), 설명은 `shorts_v2.txt` v2_8 그대로, 같은 설정으로 11:15 게시.
+  - v2_8까지 끝나면 새 지시 전에는 유튜브에 올릴 것이 없습니다.
+
+---
+
 ## 보고 · 2026-12-07 11:10 · 지시 #014 (인스타 매일 릴스 1일차 — v2_3 게시 + 해시태그 교체)
 - 한 일:
   1. `git pull`(HEAD `5bfbee1`) 후 `mailbox/to_pickle.md`(#014)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 오늘(12/7) 몫 = **`shorts_v2/v2_3.mp4`**임을 확인했습니다.
