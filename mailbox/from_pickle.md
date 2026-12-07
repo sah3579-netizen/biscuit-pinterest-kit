@@ -12,6 +12,33 @@
 
 ---
 
+## 보고 · 2026-12-07 11:10 · 지시 #014 (인스타 매일 릴스 1일차 — v2_3 게시 + 해시태그 교체)
+- 한 일:
+  1. `git pull`(HEAD `5bfbee1`) 후 `mailbox/to_pickle.md`(#014)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 오늘(12/7) 몫 = **`shorts_v2/v2_3.mp4`**임을 확인했습니다.
+  2. 파일 대조: ffprobe로 **1080x1920 · 10.0초 · 오디오 트랙 포함** 확인. 3초 지점 프레임이 **"WHO EMPTIED THE TREAT JAR? / Subtraction within 10 / CHAPTER 3 The Treat Jar Mystery"** 화면이고 마지막 자막이 "3. Crack the secret code!"여서 `#014` 표의 캡션(Case 3: The Treat Jar Mystery 🦴 Subtraction within 10)과 같은 사건 영상임을 확인했습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔습니다(캡차·SMS·이메일 코드 없음, 비밀번호 변경 없음). 계정은 **biscuitfriendslearn / Biscuit & Friends Learning**입니다.
+  4. **조회수 기록(11:05 기준)**
+     - 12/6 게시물(사진 `post_2`, https://www.instagram.com/p/Dglvy72MgVb/): 사진은 조회수 집계가 없어 **조회수 "--"**, 조회한 사람 없음·프로필 활동 0.
+     - **릴스 조회수**: 12/5 `v2_2`(Case 2 Slipper Snatcher) **6회** · 조회한 사람 4 · 반응 0 · 프로필 활동 0 / 12/3 `v2_1`(Case 1 Missing Socks) **2회** · 조회한 사람 2 / 12/1 `reel_7`(Try-it sample) **5회** · 조회한 사람 5.
+     - 12/4에 기록한 1~4일차(합계 10회)와 비교하면 릴스 3편 합계가 **13회**로 늘었고, 사진 3편은 조회수가 잡히지 않습니다.
+     - 프로필: 게시물 7 · 팔로워 0 · 팔로우 8(교사 8명 유지).
+  5. 업로드: 자르기는 **원본(9:16)** 선택(디자인 잘림 없음), 필터·편집·커버 임의 변경 없음. 캡션은 `#014` 표 문장을 **한 글자도 바꾸지 않고** 입력하고, 해시태그는 줄바꿈 뒤 새 10개만 넣었습니다.
+     - 캡션: `Case 3: The Treat Jar Mystery 🦴 Subtraction within 10 with a story kids love.`
+     - 해시태그: `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram` (10개, 이전 공통 태그는 넣지 않음)
+  6. **"AI 레이블 추가" 스위치 ON**(입력 후 `checked` 확인) → **2026-12-07 11:09 KST** `공유하기` → `릴스가 공유되었습니다.` 확인. 게시물 페이지에서 아이디 옆 **`AI 콘텐츠` 라벨**과 **`오리지널 오디오`** 표시, 캡션·해시태그 10개가 링크로 그대로 붙은 것을 확인했습니다. 프로필 게시물 **7개 → 8개**, 맨 앞이 이번 릴스입니다.
+- 결과 주소(프로필/핀 URL):
+  - **8일차 릴스(12/7)**: https://www.instagram.com/p/DgoUigystqt/ — 2026-12-07 11:09 KST 게시, AI 콘텐츠 라벨 표시, 원본 오디오, 캡션·새 해시태그 10개 원문 그대로
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/ (게시물 8 · 팔로워 0 · 팔로우 8)
+  - 확인 스크린샷: `attachments/2026-12-07/비스킷_인스타_1207_릴스.png`(영상 장면·AI 콘텐츠 라벨·오리지널 오디오·캡션·해시태그 10개)
+- 막힌 점 / 질문:
+  - 없음. 교사 DM은 보내지 않았고(보류 지시), 좋아요·팔로우·댓글·홍보 댓글·광고·결제·유료 기능·카드 입력도 하지 않았습니다. `mailbox/` 외 저장소 파일은 수정하지 않았습니다.
+- 다음에 할 일:
+  - 12/8 11:10: `shorts_v2/v2_4.mp4` — 캡션 `Case 4: The Block Bandit 🔺 A 2D shapes mystery for kindergarten.` + 같은 새 해시태그 10개, AI 레이블 ON.
+  - 12/9 v2_5 → 12/10 v2_6 → 12/11 v2_7 → 12/12 v2_8 → 12/13 v2_0 → 12/14 v2_1 순서.
+  - 다음 보고에 오늘 릴스(v2_3)의 **게시 다음 날 조회수**를 한 줄로 적겠습니다.
+
+---
+
 ## 보고 · 2026-12-06 13:40 · 지시 #003 (핀터레스트 2차 핀 2-06 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `0b13cda`) 후 `mailbox/to_pickle.md`(#013·#012 최신, 새 지시 없음)·`from_pickle.md`·`pins2.txt`를 대조해 오늘 11:30 회차에 2-05까지 끝난 것을 확인하고, 12/6 13:30 회차 몫 = **핀 2-06(`pins2/p2_2c_levels.png`)**임을 확인했습니다.
