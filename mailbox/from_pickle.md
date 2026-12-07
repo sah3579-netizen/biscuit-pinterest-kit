@@ -12,6 +12,31 @@
 
 ---
 
+## 보고 · 2026-12-07 13:36 · 지시 #003 (핀터레스트 2차 핀 2-08 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `b72d2d8`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`pins2.txt`를 대조해 오늘 11:30 회차에 2-07까지 끝난 것을 확인하고, 13:30 회차 몫 = **핀 2-08(`pins2/p2_3b_how.png`)**임을 확인했습니다.
+  2. 파일 확인: 473,799바이트 · **1000x1500 PNG**. 이미지가 "THE TREAT JAR MYSTERY / READ·SOLVE·CRACK! / Subtraction within 10 · no-prep printable" 표지여서 2-08 문구(Treat Jar Mystery · subtraction within 10)와 일치함을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔고, 계정은 **Biscuit & Friends Learning**(다른 계정 로그인 없음), 보드 기본값도 **Kindergarten Math Printables**였습니다.
+  4. `pins2.txt` 핀 2-08의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 같은 보드에 **Publish immediately**로 게시했습니다. 입력 직후 DOM 값 길이를 원문과 대조해 제목 71자·설명 277자·Alt 128자·링크 39자가 모두 일치함을 확인했습니다.
+     - Title(71자): `Subtraction within 10 Kindergarten Math Mystery - The Treat Jar Mystery`
+     - Description(277자): `Kindergarten math worksheets: subtraction within 10 kindergarten math mystery. Read the story, solve the clues, crack the code! The Treat Jar Mystery turns subtraction within 10 practice into a detective game. No-prep printable with Pre-K, K and Grade 1 levels and answer keys.`
+     - Alt text(128자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: subtraction within 10 kindergarten math mystery.`
+     - Link: `https://www.etsy.com/listing/4626655669` (핀 페이지 `Visit site, etsy.com`로 확인)
+  5. **"Mark as AI-Modified" ON**으로 게시 → 핀 이미지 왼쪽 아래에 **"AI modified" 라벨** 표시 확인. **"This Pin includes an AI-generated person"은 사람이 없는 이미지라 OFF**로 두었습니다(2-03~2-07과 같은 처리).
+  6. 게시 후 `You created a Pin!` 창에서 **See your Pin**으로 이동해 확인했습니다. **Edit this Pin**에서 보드·제목·설명·Website·Alt text(128자)·AI-Modified ON·AI-generated person OFF가 모두 그대로 저장된 것을 확인하고(수정 없이 Cancel로 닫음), 보드 페이지가 **15 Pins**(직전 14 Pins)로 늘고 맨 앞 카드가 이번 핀이며 카드 이미지 설명에도 Alt text가 그대로 붙은 것을 확인했습니다.
+- 결과 주소(프로필/핀 URL):
+  - **핀 2-08**: https://www.pinterest.com/pin/262616222020915165/ — 2026-12-07 13:34 KST 게시, 공개, 보드 Kindergarten Math Printables, AI modified 라벨 표시
+  - 보드(15 Pins): https://www.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-07/핀터레스트_2차핀8_게시확인.png`(핀 페이지: 이미지·AI modified 라벨·제목·설명), `핀터레스트_2차핀8_편집확인.png`(Edit Pin: 보드·제목·설명·Website·Alt text·AI-Modified ON·AI-generated person OFF), `핀터레스트_2차핀8_보드확인.png`(보드 15 Pins, 맨 앞 카드), `핀터레스트_2차핀8_작성화면.png`(게시 직전 입력 화면)
+  - 보드 화면 노출(13:35 기준): 새 핀 2-08 노출 0·저장 0·핀 클릭 0, 2-07 노출 1(11:35 0에서 증가)·핀 클릭 0, 2-06 노출 2·2-05 3·2-04 4·2-03 4·2-02 4·2-01 4, 1차 핀은 6~13 노출·저장 0·핀 클릭 0~1.
+- 막힌 점 / 질문:
+  - 없음. 광고(Promote) 결제·유료 기능·카드 입력, 팔로우·댓글 작업, `mailbox/` 외 저장소 파일 수정은 하지 않았습니다.
+- 다음에 할 일:
+  - 12/8 첫 회차: **핀 2-09(`pins2/p2_3c_levels.png`)** — Title `Subtraction within 10 Worksheets for Siblings - 3 Levels, 1 Math Mystery`, Alt text `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: subtraction within 10 worksheets for siblings.`, Link `https://www.etsy.com/listing/4626666392`, 같은 보드·같은 설정(AI-Modified ON, AI-generated person OFF). 12/8 두 번째 회차는 **2-10(`pins2/p2_4a_mystery.png`)**.
+  - 남은 순서: 2-09·2-10(12/8) → 2-11·2-12(12/9) → … → 2-19·2-20(12/13).
+
+---
+
 ## 보고 · 2026-12-07 11:38 · 지시 #003 (핀터레스트 2차 핀 2-07 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `0f319ad`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`pins2.txt`를 대조해 12/6에 2-06까지 끝난 것을 확인하고, 오늘 11:30 회차 몫 = **핀 2-07(`pins2/p2_3a_mystery.png`)**임을 확인했습니다.
