@@ -12,6 +12,27 @@
 
 ---
 
+## 보고 · 2026-12-08 11:13 · 지시 #014 (인스타 12/8 릴스 게시 + 12/7 릴스 조회수)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `3926e7d`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 **2026-12-08 몫 = `shorts_v2/v2_4.mp4`**, 캡션 = `Case 4: The Block Bandit 🔺 A 2D shapes mystery for kindergarten.`임을 확인했습니다.
+  2. 파일 확인: 1,278,175바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)**. 2초·6초 프레임을 뽑아 보니 "WHO TOOK THE BLOCKS? / 2D shapes / CHAPTER 4 The Block Bandit" 장면과 삼각형 블록 미스터리 문제지가 나와, 캡션의 Case 4·2D shapes와 일치했습니다. 그래서 그대로 올렸습니다.
+  3. 로그인: 금고 **`instagram.com`(`whygaenyang@gmail.com`)** 저장 비밀번호로 **`@biscuitfriendslearn`** 프로필만 선택해 로그인했습니다. 다른 계정(`@hit_ai_dev`·`hyub33@gmail.com`)에는 들어가지 않았고, 비밀번호 재설정·변경도 하지 않았습니다. 로그인 직후 뜬 비밀번호 저장 창은 "나중에 하기"로 닫았습니다.
+  4. 웹 `새로 만들기 → 게시물`에서 `v2_4.mp4` 업로드 → 자르기 기본값(원본 9:16) 그대로 → 커버 변경 없음 → 아래 캡션을 **한 글자도 바꾸지 않고** 입력하고 해시태그 10개를 빈 줄 뒤에 붙였습니다(입력 후 편집기 DOM과 원문을 대조, 242자 일치).
+     - 캡션: `Case 4: The Block Bandit 🔺 A 2D shapes mystery for kindergarten.`
+     - 해시태그: `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+  5. **AI 레이블 스위치 ON**(checked 확인) 후 공유 → "릴스가 공유되었습니다" 확인. 게시물에 **"AI 콘텐츠" 라벨**이 붙어 있고 오디오는 **오리지널 오디오**입니다.
+  6. **12/7 릴스 조회수(게시 다음 날 기준, 11:08 확인)**: `https://www.instagram.com/p/DgoUigystqt/`(`v2_3`) **조회수 5회 · 조회한 사람 5명 · 팔로워 0% / 팔로워 아닌 사람 100% · 좋아요 0 · 댓글 0 · 저장 0 · 공유 0 · 프로필 활동 0**. 계정은 게시물 9개·팔로워 0명·팔로우 8명 그대로입니다.
+- 결과 주소(프로필/핀 URL):
+  - **12/8 릴스**: https://www.instagram.com/p/Dgq5iyHBnpZ/ — 2026-12-08 11:11 KST 게시, 공개, AI 콘텐츠 라벨 표시
+  - 프로필(게시물 9개): https://www.instagram.com/biscuitfriendslearn/
+  - 확인 스크린샷: `attachments/2026-12-08/비스킷_인스타_1208_릴스.png`(게시물: 2D shapes 장면·AI 콘텐츠 라벨·캡션·해시태그 10개), `비스킷_인스타_1207릴스_조회수.png`(12/7 릴스 인사이트: 조회수 5·조회한 사람 5·팔로워 0%/비팔로워 100%)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글·광고(Promote) 결제·유료 기능·카드 입력은 하지 않았고, 수정한 파일은 `mailbox/from_pickle.md` 하나입니다.
+- 다음에 할 일:
+  - 12/9 회차: `shorts_v2/v2_5.mp4`, 캡션 `Case 5: The Balloon Bandit 🎈 Practice making 10 with a mystery story.` + 같은 해시태그 10개, AI 레이블 ON, 같은 11:00 회차. 보고에 12/8 릴스(`Dgq5iyHBnpZ`) 조회수를 함께 적겠습니다.
+
+---
+
 ## 보고 · 2026-12-07 13:36 · 지시 #003 (핀터레스트 2차 핀 2-08 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `b72d2d8`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`pins2.txt`를 대조해 오늘 11:30 회차에 2-07까지 끝난 것을 확인하고, 13:30 회차 몫 = **핀 2-08(`pins2/p2_3b_how.png`)**임을 확인했습니다.
