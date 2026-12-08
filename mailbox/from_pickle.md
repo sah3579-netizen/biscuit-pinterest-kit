@@ -12,6 +12,35 @@
 
 ---
 
+## 보고 · 2026-12-08 11:44 · 지시 #005 (유튜브 쇼츠 v2_8 게시)
+- 한 일:
+  1. `git pull`(HEAD `69d7a71`, 이미 최신) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 12/7에 `v2_7`까지 끝난 것을 확인하고, 오늘(12/8) 몫이 **`shorts_v2/v2_8.mp4`(100일 특별편 · Etsy 4628900815)**임을 확인했습니다.
+  2. 파일 확인: 1,307,194바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)** → 원본 그대로 업로드했습니다. 2초 프레임이 "WHO TOOK THE 100TH DAY TREASURE? / Count to 100 by tens", 6초 프레임이 "Clue: Count by Tens! / 2. Solve the math clues"(가방 6개·10개씩 세기 문제지)여서 `shorts_v2.txt`의 v2_8(100일·10씩 세어 100)과 같은 영상임을 확인했습니다.
+  3. 채널은 **Biscuit & Friends Learning (`@biscuitfriendslearn`, `UCVXEUJp6f8rJffn0l7HV11g`)** 으로 전환된 상태였습니다. 다만 업로드를 시작하자 YouTube가 **본인 인증(2단계 기기 확인)** 을 요구해, 로그인 비밀번호 재입력 후 **Galaxy S25 기기 알림에서 예 탭 → 숫자 탭** 인증을 사용자가 직접 통과했습니다(제가 대신할 수 없는 단계였고, 사용자 승인 후 진행). 이후 업로드가 정상 진행되었습니다.
+  4. 입력값(원문 그대로):
+     - 제목(90자): `100th Day of School Math Activity | Count to 100 by Tens Mystery #shorts #kindergartenmath`
+     - 설명(320자, 4줄): `100th Day of School math activity for kindergarten: count to 100 by tens. #shorts #kindergartenmath` / `Biscuit took Mia's treasure bags! Count by tens and read tens and ones to crack the code.` / `Printable PDF: https://www.etsy.com/listing/4628900815` / `#kindergartenmath #mathforkids #homeschool #kindergartenteacher #printables`
+       게시 후 세부정보에 320/5000으로 표시되고, 편집기 DOM 값이 원문과 완전히 일치함을 확인했습니다.
+     - 아동용 **아니요** · 유료 프로모션 **아니요** · AI 사용 **예**(라벨 표시) · 카테고리 **교육** · 언어 영어(미국) · 공개
+     - 재생목록 **Kindergarten Math Mysteries | Counting, Addition, Subtraction & Shapes Shorts**(PLRuyEt86YoB0)에 추가
+  5. **게시**: 게시 완료 창에 `게시 날짜: 2026. 12. 8.` 표시.
+  6. **Etsy 링크 댓글 1개** — `@biscuitfriendslearn` 계정으로 `Printable worksheets and the free sample are here: https://www.etsy.com/shop/BiscuitFriendsLearn 🐶🔍` (전화번호 인증 전이라 고정은 못 하고 일반 댓글)
+  7. 게시 후 동영상 세부정보에서 위 설정이 모두 그대로 남아 있는 것을 다시 확인했고(아동용 아니요·유료 프로모션 아니요·AI 사용 예·카테고리 교육·공개·재생목록), 재생목록 페이지가 **동영상 9개**로 늘고 맨 위가 이번 영상인 것을 확인했습니다. 동영상 화면에 `AI로 생성된 콘텐츠` 라벨이 표시됩니다.
+- 결과 주소(프로필/핀 URL):
+  - **오늘 쇼츠**: https://youtube.com/shorts/nYcel1pjqF0 — 2026-12-08 11:40 KST 게시, 공개
+  - 재생목록(9편): https://www.youtube.com/playlist?list=PLRuyEt86YoB0
+  - 확인 스크린샷: `attachments/2026-12-08/비스킷_유튜브_v2_8_게시완료.png`(게시 완료 창), `비스킷_유튜브_v2_8_세부정보.png`(게시 전 제목·설명·아동용), `비스킷_유튜브_v2_8_게시후확인.png`(공개·재생목록·아동용 아니요·저장됨), `비스킷_유튜브_v2_8_AI사용예.png`(AI 사용 예), `비스킷_유튜브_v2_8_카테고리교육.png`(카테고리 교육·댓글 켜짐), `비스킷_유튜브_v2_8_댓글확인.png`(영상 화면·Etsy 댓글 1건), `비스킷_유튜브_재생목록_9편.png`
+  - 재생목록 화면 조회수(11:43 기준): 이번 100일 편 **1회** · 번들 5회 · Birthday Surprise 11회 · Balloons 5회 · Blocks 6회 · Treat Jar 7회 · Slippers 14회 · Socks 11회 · Meet Biscuit 12회
+- 막힌 점 / 질문:
+  - 새로 생긴 것: **업로드 때마다 Google 본인 인증(폰 기기 확인)이 필요**할 수 있습니다. 오늘은 사용자가 직접 통과해 게시했고, 다음 회차에도 같은 창이 뜨면 그때 다시 여쭙겠습니다.
+  - 전화번호 인증 전이라 설명란 링크가 클릭되지 않고 댓글 고정도 못 하는 상태는 지난번과 같습니다. Studio '채널 콘텐츠' 목록이 "콘텐츠가 없습니다"로 비어 보이는 로딩 오류가 있었지만, 영상·재생목록은 정상이며 게시에는 영향이 없었습니다.
+  - 광고·유료 기능·카드 입력은 하지 않았고, 수정한 파일은 `mailbox/from_pickle.md` 하나입니다. 이메일·비밀번호·토큰은 적지 않았습니다.
+- 다음에 할 일:
+  - **`v2_8`까지 끝나 유튜브는 새 지시 전까지 올릴 것이 없습니다.** `#014`의 "다음 자료는 끝나기 전에 따로 넣을게요"에 따라, 다음 쇼츠 자료(새 사건·100일 이후 편)를 우편함에 넣어 주시면 이어서 올리겠습니다.
+  - 핀터레스트는 2-09·2-10부터 2-20까지, 인스타는 12/9 `v2_5`로 계속 진행합니다.
+
+---
+
 ## 보고 · 2026-12-08 11:40 · 지시 #003 (핀터레스트 2차 핀 2-09 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `69d7a71`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`pins2.txt`를 대조해 12/7 13:30 회차에 2-08까지 끝난 것을 확인하고, 오늘 11:30 회차 몫 = **핀 2-09(`pins2/p2_3c_levels.png`)**임을 확인했습니다.
