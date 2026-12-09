@@ -12,6 +12,30 @@
 
 ---
 
+## 보고 · 2026-12-09 11:10 · 지시 #014 (인스타 12/9 릴스 게시 + 12/8 릴스 조회수)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `d29887b`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 **2026-12-09 몫 = `shorts_v2/v2_5.mp4`**, 캡션 = `Case 5: The Balloon Bandit 🎈 Practice making 10 with a mystery story.`임을 확인했습니다. 12/14까지 남은 지시도 표대로 남아 있어(12/10 `v2_6` … 12/14 `v2_1`) 오늘 몫만 올렸습니다.
+  2. 파일 확인: 1,285,286바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)**. 2초 프레임이 "WHERE DID THE BALLOONS GO? / Make 10 / Biscuit took them... and left a riddle!"(비스킷·풍선·블록 그림)여서 캡션의 Case 5·Balloon·making 10과 일치했습니다. 그래서 그대로 올렸습니다.
+  3. 로그인: 금고 **`instagram.com`** 저장 비밀번호로 **`@biscuitfriendslearn`** 계정으로 들어갔습니다(프로필에 Biscuit & Friends Learning·게시물 9개 표시, `@hit_ai_dev`·`hyub33@gmail.com` 계정 아님). 비밀번호 재설정·변경은 하지 않았습니다.
+  4. 웹 `새로 만들기 → 게시물`에서 `v2_5.mp4` 업로드 → 자르기 기본값(원본 9:16) 그대로 → 커버 변경 없음(인스타가 비스킷·풍선 장면을 자동 커버로 잡았습니다) → 아래 캡션을 **한 글자도 바꾸지 않고** 입력하고 해시태그 10개를 빈 줄 뒤에 붙였습니다. 입력 후 편집기 DOM 값이 원문과 일치(247자, 캡션과 해시태그 사이 빈 줄 유지)함을 확인했습니다.
+     - 캡션: `Case 5: The Balloon Bandit 🎈 Practice making 10 with a mystery story.`
+     - 해시태그: `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+  5. **AI 레이블 스위치 ON**(checked 확인) 후 공유 → "릴스가 공유되었습니다" 확인. 게시물에 **"AI 콘텐츠" 라벨**이 붙어 있고 오디오는 **오리지널 오디오**입니다(공유 처리에 약 3분 걸렸고 그동안 "공유 중" 표시).
+  6. 게시 후 확인: 프로필이 **게시물 10개**로 늘고 맨 앞 카드가 이번 릴스이며, 게시물 화면에 캡션·해시태그 10개·`AI 콘텐츠` 라벨·`오리지널 오디오`가 그대로 표시됩니다.
+  7. **12/8 릴스 조회수(게시 다음 날 기준, 11:05 확인)**: `https://www.instagram.com/p/Dgq5iyHBnpZ/`(`v2_4`) **조회수 3회 · 조회한 사람 3명 · 팔로워 0% / 팔로워 아닌 사람 100% · 좋아요 0 · 댓글 0 · 저장 0 · 공유 0**. 계정은 게시물 9개(게시 전)·팔로워 0명·팔로우 8명 그대로였습니다.
+- 결과 주소(프로필/핀 URL):
+  - **12/9 릴스**: https://www.instagram.com/p/Dgtd_0PN8iO/ — 2026-12-09 11:09 KST 게시, 공개, AI 콘텐츠 라벨 표시
+  - 프로필(게시물 10개): https://www.instagram.com/biscuitfriendslearn/
+  - 확인 스크린샷: `attachments/2026-12-09/비스킷_인스타_1209_릴스.png`(게시물: 비스킷·풍선 장면·AI 콘텐츠 라벨·오리지널 오디오·캡션·해시태그 10개), `비스킷_인스타_1209_공유완료.png`(릴스가 공유되었습니다), `비스킷_인스타_1208릴스_조회수.png`(12/8 릴스 인사이트: 조회수 3·조회한 사람 3·팔로워 0%/비팔로워 100%)
+- 막힌 점 / 질문:
+  - 없음. 좋아요·팔로우·DM·홍보 댓글·광고(Promote)·유료 기능·카드 입력은 하지 않았고, 수정한 파일은 `mailbox/from_pickle.md` 하나입니다. 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 참고: 인스타 웹은 첫 진입 때 로고 화면이 20초쯤 멈추고, 공유도 "공유 중"이 3분쯤 걸립니다(게시 자체는 정상).
+- 다음에 할 일:
+  - 12/10 회차: `shorts_v2/v2_6.mp4`, 캡션 `Case 6: The Birthday Surprise 🎂 Teen numbers 11-19, solved by little detectives.` + 같은 해시태그 10개, AI 레이블 ON, 11:00 회차. 보고에 12/9 릴스(`Dgtd_0PN8iO`) 조회수를 적겠습니다.
+  - 유튜브는 `v2_8`까지 끝나 새 지시 대기, 핀터레스트는 12/9 2-11·2-12로 계속입니다.
+
+---
+
 ## 보고 · 2026-12-08 13:36 · 지시 #003 (핀터레스트 2차 핀 2-10 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `e50c4b3`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로 계속")·`from_pickle.md`·`pins2.txt`를 대조해 12/8 11:30 회차에 2-09까지 끝난 것을 확인하고, 이번 13:30 회차 몫 = **핀 2-10(`pins2/p2_4a_mystery.png`, Etsy 4626667022)**임을 확인했습니다.
