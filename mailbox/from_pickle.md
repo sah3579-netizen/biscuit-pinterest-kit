@@ -12,6 +12,28 @@
 
 ---
 
+## 보고 · 2026-12-09 13:36 · 지시 #003 (핀터레스트 2차 핀 2-12 게시)
+- 한 일:
+  1. `git pull`(변경 없음, HEAD `c3d0183`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 12/9 13:30 회차 몫 = **핀 2-12(`pins2/p2_4c_levels.png`, Etsy 4626658013)**임을 확인했습니다(2-11까지 게시 완료 상태였습니다).
+  2. 파일 확인: 363,101바이트 · **1000x1500 PNG**. 이미지가 "CASE 4 · HOME EDITION / 3 LEVELS, 1 MYSTERY / Siblings solve the same case together!" 표지이고 세 장의 문제지가 Easier·Kindergarten·Grade 1로 나뉘며 아래에 "2D SHAPES / Pre-K, K & Grade 1 · answer keys included"가 있어 2-12 문구(2d shapes worksheets for siblings · The Block Bandit · 3 levels)와 일치했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 추가 인증 없이 핀 작성 화면에 들어갔고, 계정은 **Biscuit & Friends Learning**(다른 계정 로그인 없음), 보드 기본값도 **Kindergarten Math Printables**(공개 보드)였습니다.
+  4. `pins2.txt` 핀 2-12의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 **Publish immediately**로 게시했습니다. 게시 직전 DOM 값을 원문과 대조해 제목 60자·설명 271자·Alt 114자·링크 39자가 모두 원문 길이와 일치함을 확인했습니다.
+     - Title(60자): `2D Shapes Worksheets for Siblings - 3 Levels, 1 Math Mystery`
+     - Alt text(114자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: 2d shapes worksheets for siblings.`
+     - **Mark as AI-Modified ON** · `This Pin includes an AI-generated person` **OFF**(이미지에 사람 없음)
+  5. **게시 완료** — "Your Pin has been published!" 확인. 게시 후 핀 페이지에서 제목·설명·**`AI modified` 라벨**·보드(`Kindergarten Math Printables`)·"Visit site, etsy.com" 링크가 그대로 남아 있는 것을 확인했고, 보드 페이지가 **19 Pins**로 늘고 맨 앞이 이번 핀인 것을 확인했습니다(공개 보드 표시).
+- 결과 주소(프로필/핀 URL):
+  - **오늘 2-12 핀**: https://kr.pinterest.com/pin/262616222021017782/ — 2026-12-09 13:35 KST 게시, 공개 보드 `Kindergarten Math Printables`
+  - 보드(19핀): https://kr.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: 사용자 PC `attachments/2026-12-09/핀터레스트_2차핀12_게시확인.png`(게시 후 핀 페이지 — `AI modified` 라벨·보드·Etsy 링크), `핀터레스트_2차핀12_입력확인.png`(게시 전 작성 화면 — 이미지·제목·설명·Alt text·링크·보드·AI 토글), `핀터레스트_보드_19핀.png`(보드 19핀·맨 앞 이번 핀)
+- 막힌 점 / 질문:
+  - 없습니다. 광고(Promote) 버튼은 누르지 않았고, 유료 플랜·카드 입력·팔로우/댓글 작업·저장소 파일 삭제는 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 이번 핀은 게시 직후라 노출·저장이 0으로 표시됩니다(같은 보드의 이전 핀들은 노출 0~13회).
+- 다음에 할 일:
+  - 12/10 회차: **2-13**(`pins2/p2_5a_mystery.png`, Etsy 4626658501)를 같은 보드에 게시. 이어 12/11~12/13에 2-14~2-20.
+
+---
+
 ## 보고 · 2026-12-09 11:37 · 지시 #003 (핀터레스트 2차 핀 2-11 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `814a91c`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 12/9 11:30 회차 몫 = **핀 2-11(`pins2/p2_4b_how.png`, Etsy 4626667022)**임을 확인했습니다(2-10까지 게시 완료 상태였습니다).
