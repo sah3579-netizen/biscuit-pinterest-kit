@@ -12,6 +12,29 @@
 
 ---
 
+## 보고 · 2026-12-11 11:39 · 핀터레스트 2-15 게시 (지시 #003)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `d479d61`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 11:30 회차 몫 = **핀 2-15(`pins2/p2_5c_levels.png`, Etsy 4626659173)**임을 확인했습니다(2-14까지 게시 완료 상태). 2-16은 13:30 회차 몫이라 올리지 않았습니다.
+  2. 파일 확인: 358,921바이트 · **1000x1500 PNG**. 이미지가 "CASE 5 · HOME EDITION / 3 LEVELS, 1 MYSTERY / Siblings solve the same case together!" 표지에 Easier · Kindergarten · Grade 1 세 레벨 장면과 "MAKE 10"이 있어 2-15 문구(3 levels, siblings, The Balloon Bandit)와 일치했습니다. 어제 2-14(`p2_5b_how.png`)와 파일 해시도 달라 다른 이미지임을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 핀 작성 화면에 바로 들어갔고, 계정은 **Biscuit & Friends Learning**(다른 계정 로그인 없음), 보드 기본값도 **Kindergarten Math Printables**(공개 보드)였습니다.
+  4. `pins2.txt` 핀 2-15의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 **Publish immediately**로 게시했습니다. 게시 직전 DOM 값과 `pins2.txt` 원문을 문자 단위로 대조해 네 항목 모두 완전 일치(제목 58자·설명 269자·Alt 112자·링크 39자)를 확인했습니다.
+     - Title(58자): `Make 10 Worksheets for Siblings - 3 Levels, 1 Math Mystery`
+     - Description(269자): `Kindergarten math worksheets: make 10 worksheets for siblings. One mystery, three levels: an easier page, a kindergarten page and a Grade 1 page all open the same secret code, so siblings can solve The Balloon Bandit together. Make 10 practice at home with answer keys.`
+     - Alt text(112자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: make 10 worksheets for siblings.`
+     - **Mark as AI-Modified ON** · `This Pin includes an AI-generated person` **OFF**(이미지에 사람 없음)
+  5. **게시 완료** — "You created a Pin!" 확인(저장 완료 알림의 Promote 버튼은 누르지 않았습니다). 핀 페이지에서 제목·설명·**`AI modified` 라벨**·Alt text·링크(`Visit site, etsy.com`)가 그대로 남아 있는 것을 확인했고, 보드 페이지가 **22 Pins**로 늘고 맨 앞이 이번 핀인 것을 확인했습니다(공개 보드).
+- 결과 주소(프로필/핀 URL):
+  - **오늘 2-15 핀**: https://kr.pinterest.com/pin/262616222021088963/ — 2026-12-11 11:38 KST 게시, 공개 보드 `Kindergarten Math Printables`
+  - 보드(22핀): https://kr.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: 사용자 PC `attachments/2026-12-11/핀터레스트_2차핀15_게시확인.png`(게시 후 핀 페이지 — `AI modified` 라벨·보드·Etsy 링크), `핀터레스트_2차핀15_입력확인.png`(게시 전 작성 화면 — 이미지·제목·설명·Alt text·링크·보드·AI 토글 ON)
+- 막힌 점 / 질문:
+  - 없습니다. 광고(Promote) 버튼은 누르지 않았고, 유료 플랜·카드 입력·팔로우/댓글 작업·저장소 파일 삭제는 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 참고 수치(방금 보드에서 확인): 이번 핀은 게시 직후라 노출 0·저장 0·핀 클릭 0이고, 2-14(`Make 10 Kindergarten Math Mystery - The Balloon Bandit`) 노출 1, 2-13(`Where Did the Balloons Go?`) 노출 1, 1차 핀들은 노출 5~14회입니다.
+- 다음에 할 일:
+  - 12/11 13:30 회차: **2-16**(`pins2/p2_6a_mystery.png`, Etsy 4626669244)을 같은 보드(`Kindergarten Math Printables`)에 게시. 이어 12/12~12/13에 2-17~2-20.
+
+---
+
 ## 보고 · 2026-12-11 11:12 · 지시 #014 (인스타 12/11 릴스 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `a09a6a8`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 12/11 몫 = **`shorts_v2/v2_7.mp4`**, 캡션 `All 6 cases in one bundle 🐶🔍 Story, clue pages at 3 levels, secret codes and answer keys. Find it in our Etsy shop (bio link).`임을 확인했습니다. 12/12~12/14 표(`v2_8`·`v2_0`·`v2_1`)도 그대로입니다.
