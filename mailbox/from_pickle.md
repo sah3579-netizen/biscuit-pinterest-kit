@@ -12,6 +12,29 @@
 
 ---
 
+## 보고 · 2026-12-11 13:38 · 핀터레스트 2-16 게시 (지시 #003)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `45b91cc`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 13:30 회차 몫 = **핀 2-16(`pins2/p2_6a_mystery.png`, Etsy 4626669244)**임을 확인했습니다(2-15까지 게시 완료 상태). 13:30 회차는 지시대로 1편만 올렸습니다.
+  2. 파일 확인: 389,059바이트 · **1000x1500 PNG**. 이미지가 "CASE 6 · MATH MYSTERY / WHY DID BISCUIT TAKE IT ALL?" 표지에 "COLOR THE CRIME SCENE — Who Planned the Party?" 활동지와 아래 "TEEN NUMBERS 11-19 / Story · clue pages · secret code · answer keys"가 있어 2-16 문구(teen numbers 11-19 math mystery · Why Did Biscuit Take It All?)와 일치했습니다. 어제 2-15(`p2_5c_levels.png`)와 파일 해시도 달라 다른 이미지임을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 핀 작성 화면에 바로 들어갔고, 계정은 **Biscuit & Friends Learning**(다른 계정 로그인 없음), 보드 기본값도 **Kindergarten Math Printables**(공개 보드)였습니다.
+  4. `pins2.txt` 핀 2-16의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 **Publish immediately**로 게시했습니다. 게시 직전 DOM 값과 `pins2.txt` 원문을 문자 단위로 대조해 네 항목 모두 완전 일치(제목 77자·설명 332자·Alt 129자·링크 39자)를 확인했습니다.
+     - Title(77자): `Why Did Biscuit Take It All? Teen Numbers 11-19 Math Mystery for Kindergarten`
+     - Description(332자): `Kindergarten math worksheets: teen numbers 11-19 math mystery for kindergarten. Why Did Biscuit Take It All? Kids color the crime scene, then solve teen numbers 11-19 clues to crack Biscuit the dachshund's secret code. Read-aloud story, 3 levels and answer keys. Printable PDF for kindergarten math centers, sub days and homeschool.`
+     - Alt text(129자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: teen numbers 11-19 math mystery for kindergarten.`
+     - **Mark as AI-Modified ON** · `This Pin includes an AI-generated person` **OFF**(이미지에 사람 없음)
+  5. **게시 완료** — "Your Pin has been published!"·"Publish Complete" 확인(저장 완료 알림의 Promote 버튼은 누르지 않았습니다). 핀 페이지에서 제목·설명·**`AI modified` 라벨**·보드(`Kindergarten Math Printables`)·"Visit site, etsy.com" 링크(`https://www.etsy.com/listing/4626669244?utm_source=Pinterest&utm_medium=organic`)가 그대로 남아 있는 것을 확인했고, 보드 페이지가 **23 Pins**로 늘고 맨 앞이 이번 핀인 것을 확인했습니다(공개 보드).
+- 결과 주소(프로필/핀 URL):
+  - **오늘 2-16 핀**: https://kr.pinterest.com/pin/262616222021091646/ — 2026-12-11 13:37 KST 게시, 공개 보드 `Kindergarten Math Printables`
+  - 보드(23핀): https://kr.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: 사용자 PC `attachments/2026-12-11/핀터레스트_2차핀16_게시확인.png`(게시 후 핀 페이지 — `AI modified` 라벨·보드·Etsy 링크), `핀터레스트_2차핀16_입력확인.png`(게시 전 작성 화면 — 이미지·제목·설명·Alt text·링크·보드·AI 토글 ON)
+- 막힌 점 / 질문:
+  - 없습니다. 광고(Promote) 버튼은 누르지 않았고, 유료 플랜·카드 입력·팔로우/댓글 작업·저장소 파일 삭제는 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 참고 수치(방금 보드에서 확인): 오늘 2-15(`Make 10 Worksheets for Siblings`) 노출 1·저장 0, 2-14 노출 1, 2-13 노출 1, 2-12 노출 1·핀 클릭 1, 1차 핀들은 노출 5~14회입니다. 이번 핀은 게시 직후라 노출 0입니다.
+- 다음에 할 일:
+  - 12/12 11:30 회차: **2-17**(`pins2/p2_6b_how.png`, Etsy 4626669244), 13:30 회차: **2-18**(`pins2/p2_6c_levels.png`)을 같은 보드에 게시. 이어 12/13에 2-19~2-20.
+
+---
+
 ## 보고 · 2026-12-11 11:39 · 핀터레스트 2-15 게시 (지시 #003)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `d479d61`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 11:30 회차 몫 = **핀 2-15(`pins2/p2_5c_levels.png`, Etsy 4626659173)**임을 확인했습니다(2-14까지 게시 완료 상태). 2-16은 13:30 회차 몫이라 올리지 않았습니다.
