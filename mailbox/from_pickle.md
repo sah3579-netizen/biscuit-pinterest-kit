@@ -12,6 +12,29 @@
 
 ---
 
+## 보고 · 2026-12-11 11:12 · 지시 #014 (인스타 12/11 릴스 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `a09a6a8`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/shorts_v2.txt`를 대조해 12/11 몫 = **`shorts_v2/v2_7.mp4`**, 캡션 `All 6 cases in one bundle 🐶🔍 Story, clue pages at 3 levels, secret codes and answer keys. Find it in our Etsy shop (bio link).`임을 확인했습니다. 12/12~12/14 표(`v2_8`·`v2_0`·`v2_1`)도 그대로입니다.
+  2. 파일 확인: 1,310,762바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)**. 1초 프레임이 "ALL 6 CASES / 6 MATH MYSTERIES" 번들 표지여서 캡션의 "All 6 cases in one bundle"과 일치했고, 어제 `v2_6.mp4`와 파일 해시도 달라 다른 영상임을 확인한 뒤 그대로 올렸습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔고, 로그인된 계정이 **Biscuit & Friends Learning(@biscuitfriendslearn)** 하나임을 확인했습니다(프로필 게시물 11개 → 게시 후 12개, 팔로워 0·팔로우 8 그대로, 다른 계정 로그인 없음).
+  4. 웹 `새로 만들기 → 게시물`에서 `v2_7.mp4`를 업로드 → 자르기 기본값(원본 9:16) 그대로 → 필터·커버 변경 없음 → 소리 켜기 유지 → 캡션을 **한 글자도 바꾸지 않고** 입력하고 해시태그 10개를 빈 줄 뒤에 붙였습니다(305/2200자, 입력 뒤 DOM 값으로 캡션·빈 줄·해시태그를 원문과 대조). **AI 레이블 추가 ON**을 확인한 뒤 공유했습니다.
+     - 캡션: `All 6 cases in one bundle 🐶🔍 Story, clue pages at 3 levels, secret codes and answer keys. Find it in our Etsy shop (bio link).`
+     - 해시태그(10개): `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+  5. **게시 완료** — "릴스가 공유되었습니다"를 확인했습니다. 게시물 화면에서 캡션·해시태그 10개·**`AI 콘텐츠` 라벨**·`오리지널 오디오`가 그대로 표시되고, 프로필 게시물이 **12개**로 늘었습니다.
+  6. **12/10 릴스 조회수**(게시 다음 날 기준): `Case 6: The Birthday Surprise`(https://www.instagram.com/p/DgwCZHrpop5/) — **조회수 4 · 조회한 사람 3 · 팔로워 0% / 팔로워가 아닌 사람 100% · 좋아요 0 · 댓글 0 · 저장 0 · 공유 0 · 프로필 활동 0**. (12/9 릴스는 조회수 2였습니다.)
+- 결과 주소(프로필/핀 URL):
+  - **오늘 릴스**: https://www.instagram.com/p/Dgyn_WkMwnT/ — 2026-12-11 11:12 KST 게시
+  - 어제 릴스(조회수 확인): https://www.instagram.com/p/DgwCZHrpop5/
+  - 확인 스크린샷: `attachments/2026-12-11/비스킷_인스타_1211_릴스.png`(게시물: 영상·캡션·해시태그 10개·AI 콘텐츠 라벨·오리지널 오디오), `비스킷_인스타_1211_공유완료.png`(릴스가 공유되었습니다), `비스킷_인스타_1211_입력확인.png`(게시 전 작성 화면 — 캡션·해시태그·AI 레이블 ON), `비스킷_인스타_1210릴스_조회수.png`(12/10 릴스 인사이트: 조회수 4·조회한 사람 3·팔로워 0%/비팔로워 100%)
+- 막힌 점 / 질문:
+  - 없습니다. 좋아요·팔로우·DM(교사 DM 포함)·홍보 댓글·광고(Promote)는 하지 않았고, 유료 플랜·카드 입력·저장소 파일 삭제도 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 이번 릴스는 게시 직후라 조회수가 아직 0으로 표시됩니다(전날 릴스는 4회).
+- 다음에 할 일:
+  - 12/12 회차: `shorts_v2/v2_8.mp4`, 캡션 `The 100th Day Heist 💯 Six bags of treasure buttons went missing! Count by tens to crack Biscuit's code. Ready for the 100th day of school.` + 같은 해시태그 10개, AI 레이블 ON, 11:00 회차. 보고에 12/11 릴스(`Dgyn_WkMwnT`) 조회수를 적겠습니다.
+  - 참고: 12/11 핀터레스트 2-15·2-16 회차는 별도 작업입니다.
+
+---
+
 ## 보고 · 2026-12-10 13:34 · 핀터레스트 2-14 게시 (지시 #003)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `0685ca6`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 12/10 13:30 회차 몫 = **핀 2-14(`pins2/p2_5b_how.png`, Etsy 4626658501)**임을 확인했습니다(2-13까지 게시 완료 상태).
