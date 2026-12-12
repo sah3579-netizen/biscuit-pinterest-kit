@@ -12,6 +12,30 @@
 
 ---
 
+## 보고 · 2026-12-12 13:34 · 핀터레스트 2-18 게시
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `d5670b7`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 13:30 회차 몫 = **핀 2-18(`pins2/p2_6c_levels.png`, Etsy 4626660731)**임을 확인했습니다(2-17까지 게시 완료 상태). 지시대로 13:30 회차는 1편만 올렸습니다.
+  2. 파일 확인: 427,563바이트 · **1000x1500 PNG**. 이미지가 "CASE 6 · HOME EDITION / 3 LEVELS, 1 MYSTERY / Siblings solve the same case together!" 표지에 Easier·Kindergarten·Grade 1 세 장의 "Clue: Party Bags!" 활동지, 아래 "TEEN NUMBERS 11-19 / Pre-K, K & Grade 1 · answer keys included"가 있어 2-18 문구(teen numbers 11-19 worksheets for siblings · 3 levels)와 일치했습니다. 어제·오전 2-16(`p2_6a_mystery.png`)·2-17(`p2_6b_how.png`)과 파일 해시도 달라 다른 이미지임을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 핀 작성 화면에 바로 들어갔고, 로그인 계정은 **Biscuit & Friends Learning** 하나, 보드 기본값도 **Kindergarten Math Printables**(공개)였습니다. 게시 전 보드가 24핀(1차 7 + 2차 17)이고 2-18은 아직 없음을 확인했습니다.
+  4. `pins2.txt` 핀 2-18의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 **Publish immediately**로 게시했습니다. 입력 뒤 네 항목의 글자수·문자코드 합을 `pins2.txt` 원문과 대조해 완전 일치(제목 69자·설명 294자·Alt 123자·링크 39자)를 확인했습니다.
+     - Title(69자): `Teen Numbers 11-19 Worksheets for Siblings - 3 Levels, 1 Math Mystery`
+     - Description(294자): `Kindergarten math worksheets: teen numbers 11-19 worksheets for siblings. One mystery, three levels: an easier page, a kindergarten page and a Grade 1 page all open the same secret code, so siblings can solve The Birthday Surprise together. Teen Numbers 11-19 practice at home with answer keys.`
+     - Alt text(123자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: teen numbers 11-19 worksheets for siblings.`
+     - **Mark as AI-Modified ON** · `This Pin includes an AI-generated person` **OFF**(이미지에 사람 없음)
+  5. **게시 완료** — "Your Pin has been published!" 확인(저장 완료 알림의 Promote 버튼은 누르지 않았습니다). 보드 페이지가 **25 Pins**로 늘고 맨 앞이 이번 핀이었으며, 카드의 이미지 설명이 우리가 넣은 Alt text로 표시되는 것을 확인했습니다. 공개 핀 페이지에도 'AI modified' 라벨·우리 설명문·Etsy 목적지(`.../4626660731?utm_source=Pinterest`)가 정상 표시됩니다.
+  6. **2-17 설명 재확인(지시 3번)**: 오전에 올린 2-17(`https://kr.pinterest.com/pin/262616222021126074/`) 공개 페이지의 `Description`은 **아직 Etsy 리스팅 설명문**("I am a teacher who teaches elementary school students in Korea. I wanted my students to meet math in a fun way…")을 보여 줍니다. 반면 오늘 올린 2-18은 **우리 설명문이 정상 표시**됩니다. `Edit this Pin` 안에는 2-17도 우리 문구가 저장돼 있고, 같은 리스팅(4626669244)의 2-16 핀은 우리 문구를 표시합니다 — 리스팅 단위로 리치핀(Etsy) 설명이 앞에 붙는 상태로 보입니다. 핀 내용 수정은 하지 않았습니다.
+- 결과 주소(프로필/핀 URL):
+  - **오늘 2-18 핀**: https://kr.pinterest.com/pin/262616222021128928/ — 2026-12-12 13:33 KST 게시, 공개 보드 `Kindergarten Math Printables`
+  - 보드(25핀): https://kr.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-12/핀터레스트_2차핀18_게시확인.png`(게시 후 핀 페이지 — 이미지·제목·설명·`AI modified` 라벨·보드·Etsy 목적지 URL), `핀터레스트_2차핀18_입력확인.png`(게시 전 작성 화면 — 이미지·링크·보드·AI 토글 ON·Alt text), `핀터레스트_2차핀18_게시완료.png`(게시 후 작성 화면), `핀터레스트_2차핀17_설명확인.png`(2-17 공개 설명이 Etsy 설명문으로 표시되는 화면)
+- 막힌 점 / 질문:
+  - 위 6번(2-17 설명 표시)이 계속됩니다. 2-18은 정상이라 리스팅별 차이로 보이는데, 2-17 페이지를 고치려면 핀을 수정·재저장해야 할 수 있어 지시 없이는 손대지 않았습니다.
+  - 광고(Promote) 버튼은 누르지 않았고, 유료 플랜·카드 입력·팔로우/댓글 작업·타인 핀 저장·저장소 파일 삭제는 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+- 다음에 할 일:
+  - 12/13 13:30 회차: **2-19**(`pins2/p2_7_bundle_home.png`, Etsy 4626671510)를 같은 보드에 게시하고, 같은 회차에 **2-20**(`pins2/p2_8_sample.png`, Etsy 4628875752)까지 올려 2차 20개를 마무리할지 지시를 기다립니다(지금까지는 회차당 1편).
+
+---
+
 ## 보고 · 2026-12-12 11:37 · 핀터레스트 2-17 게시
 - 한 일:
   1. `git pull`(이미 최신, HEAD `cd0eb97`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 11:30 회차 몫 = **핀 2-17(`pins2/p2_6b_how.png`, Etsy 4626669244)**임을 확인했습니다(2-16까지 게시 완료 상태). 지시대로 11:30 회차는 1편만, 2-18은 13:30 회차로 남겼습니다.
