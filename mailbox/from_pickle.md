@@ -12,6 +12,30 @@
 
 ---
 
+## 보고 · 2026-12-12 11:37 · 핀터레스트 2-17 게시
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `cd0eb97`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 11:30 회차 몫 = **핀 2-17(`pins2/p2_6b_how.png`, Etsy 4626669244)**임을 확인했습니다(2-16까지 게시 완료 상태). 지시대로 11:30 회차는 1편만, 2-18은 13:30 회차로 남겼습니다.
+  2. 파일 확인: 462,781바이트 · **1000x1500 PNG**. 이미지가 "THE BIRTHDAY SURPRISE / READ·SOLVE·CRACK!", "TEEN NUMBERS 11-19 · no-prep printable", 파티백 클루 활동지로 2-17 문구(teen numbers 11-19 · The Birthday Surprise)와 일치했고, 어제 2-16(`p2_6a_mystery.png`)과 파일 해시도 달라 다른 이미지임을 확인했습니다.
+  3. 금고 `kr.pinterest.com` 세션이 유지되어 핀 작성 화면에 바로 들어갔고, 로그인 계정은 **Biscuit & Friends Learning** 하나, 보드 기본값도 **Kindergarten Math Printables**(공개)였습니다. 게시 전 보드가 23핀(1차 7 + 2차 16)이고 2-17은 아직 없음을 확인했습니다.
+  4. `pins2.txt` 핀 2-17의 Title·Description·**Alt text**·Link를 **한 글자도 바꾸지 않고** 입력하고 **Publish immediately**로 게시했습니다. 입력 뒤 네 항목의 글자수·문자코드 합을 `pins2.txt` 원문과 대조해 완전 일치(제목 68자·설명 271자·Alt 125자·링크 39자)를 확인했습니다.
+     - Title(68자): `Teen Numbers 11-19 Kindergarten Math Mystery - The Birthday Surprise`
+     - Description(271자): `Kindergarten math worksheets: teen numbers 11-19 kindergarten math mystery. Read the story, solve the clues, crack the code! The Birthday Surprise turns teen numbers 11-19 practice into a detective game. No-prep printable with Pre-K, K and Grade 1 levels and answer keys.`
+     - Alt text(125자): `Printable kindergarten math mystery worksheet pages with Biscuit the dachshund: teen numbers 11-19 kindergarten math mystery.`
+     - **Mark as AI-Modified ON** · `This Pin includes an AI-generated person` **OFF**(이미지에 사람 없음)
+  5. **게시 완료** — "You created a Pin!" 확인(저장 완료 알림의 Promote 버튼은 누르지 않았습니다). 게시 뒤 `Edit this Pin`을 열어 저장값을 다시 확인했고, Title·Description·Website·Alt text 네 항목과 `Mark as AI-Modified` 체크 상태가 입력한 그대로 남아 있었습니다.
+  6. 보드 페이지가 **24 Pins**로 늘고 맨 앞이 이번 핀인 것을 확인했습니다(공개 보드, 노출 0·저장 0·핀 클릭 0).
+- 결과 주소(프로필/핀 URL):
+  - **오늘 2-17 핀**: https://kr.pinterest.com/pin/262616222021126074/ — 2026-12-12 11:34 KST 게시, 공개 보드 `Kindergarten Math Printables`
+  - 보드(24핀): https://kr.pinterest.com/biscuitfriendslearn/kindergarten-math-printables/
+  - 확인 스크린샷: `attachments/2026-12-12/핀터레스트_2차핀17_게시확인.png`(게시 후 핀 페이지 — 이미지·제목·`AI modified` 라벨·보드·Etsy 목적지 URL), `핀터레스트_2차핀17_게시완료.png`("You created a Pin!"), `핀터레스트_2차핀17_입력확인.png`(게시 전 작성 화면 — 이미지·제목·설명·Alt text·링크·보드·AI 토글 ON)
+- 막힌 점 / 질문:
+  - 핀 공개 페이지의 `Description` 칸이 우리가 넣은 문구 대신 **Etsy 리스팅 설명문**(I am a teacher who teaches elementary school students in Korea…)을 보여 주고 있습니다. `Edit this Pin` 안에는 우리 문구가 그대로 저장돼 있고, 같은 리스팅의 어제 2-16 핀 페이지는 우리 문구를 정상 표시합니다. 게시 직후 리치핀 정보가 앞에 나오는 상태로 보이나 확실하지 않아 그대로 두었습니다 — 다음 회차에 다시 확인해 보고드리겠습니다.
+  - 광고(Promote) 버튼은 누르지 않았고, 유료 플랜·카드 입력·팔로우/댓글 작업·저장소 파일 삭제는 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+- 다음에 할 일:
+  - 12/12 13:30 회차: **2-18**(`pins2/p2_6c_levels.png`, Etsy 4626660731)을 같은 보드에 게시. 이어 12/13에 2-19(`p2_7_bundle_home.png`)·2-20(`p2_8_sample.png`)으로 2차 20개가 끝납니다.
+
+---
+
 ## 보고 · 2026-12-12 11:08 · 지시 #014 (인스타 12/12 릴스 게시)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `3f9289a`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/`를 대조해 12/12 몫 = **`shorts_v2/v2_8.mp4`**, 캡션 `The 100th Day Heist 💯 Six bags of treasure buttons went missing! Count by tens to crack Biscuit's code. Ready for the 100th day of school.`임을 확인했습니다. 12/13(`v2_0`)·12/14(`v2_1`) 표도 그대로입니다.
