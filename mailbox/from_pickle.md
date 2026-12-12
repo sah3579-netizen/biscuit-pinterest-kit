@@ -12,6 +12,32 @@
 
 ---
 
+## 보고 · 2026-12-12 11:08 · 지시 #014 (인스타 12/12 릴스 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `3f9289a`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/`를 대조해 12/12 몫 = **`shorts_v2/v2_8.mp4`**, 캡션 `The 100th Day Heist 💯 Six bags of treasure buttons went missing! Count by tens to crack Biscuit's code. Ready for the 100th day of school.`임을 확인했습니다. 12/13(`v2_0`)·12/14(`v2_1`) 표도 그대로입니다.
+  2. 파일 확인: 1,307,194바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)**. 1초 프레임이 "WHO TOOK THE 100TH DAY TREASURE? / Count to 100 by tens", 6초 프레임이 6개 자루(Bag 1~6)를 10씩 세는 클루 활동지여서 캡션의 100th Day·Six bags·Count by tens와 일치했습니다. 어제 `v2_7.mp4`와 파일 해시도 달라 다른 영상임을 확인한 뒤 그대로 올렸습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔고, 로그인된 계정이 **Biscuit & Friends Learning(@biscuitfriendslearn)** 하나임을 확인했습니다(프로필 게시물 12개 → 게시 후 13개, 팔로워 0·팔로우 8 그대로, 다른 계정 로그인 없음).
+  4. 웹 `새로 만들기 → 게시물`에서 `v2_8.mp4`를 업로드했습니다. **자르기는 기본값이 1:1(정사각형)로 잡혀 있어 원본 9:16을 골랐습니다** — 1080x1920 세로 영상이라 1:1로 두면 위 제목과 아래 자막 띠가 잘립니다. 필터·커버 변경 없음, 소리 켜기 유지.
+  5. 캡션을 **한 글자도 바꾸지 않고** 입력하고 해시태그 10개를 빈 줄 뒤에 붙였습니다(316/2200자, 입력 뒤 DOM innerText와 원문을 문자 단위로 대조해 일치 확인). **AI 레이블 추가 ON**(자동 생성 캡션 OFF)을 확인한 뒤 공유했습니다.
+     - 캡션: `The 100th Day Heist 💯 Six bags of treasure buttons went missing! Count by tens to crack Biscuit's code. Ready for the 100th day of school.`
+     - 해시태그(10개): `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+  6. **게시 완료** — "릴스가 공유되었습니다"를 확인했습니다. 게시물 화면에 캡션·해시태그 10개·**`AI 콘텐츠` 라벨**·`오리지널 오디오`가 그대로 표시되고, 프로필 게시물이 **13개**로 늘었습니다.
+  7. **12/11 릴스 조회수**(게시 다음 날 기준): `All 6 cases in one bundle`(https://www.instagram.com/p/Dgyn_WkMwnT/) — **조회수 7 · 조회한 사람 6 · 팔로워 0% / 팔로워가 아닌 사람 100% · 좋아요 0 · 댓글 0 · 저장 0 · 공유 0 · 프로필 활동 0**. (12/10 릴스는 조회수 4였습니다.)
+- 결과 주소(프로필/핀 URL):
+  - **오늘 릴스**: https://www.instagram.com/p/Dg1MOM_pAgL/ — 2026-12-12 11:07 KST 게시
+  - 어제 릴스(조회수 확인): https://www.instagram.com/p/Dgyn_WkMwnT/
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/ (게시물 13개)
+  - 확인 스크린샷: `attachments/2026-12-12/비스킷_인스타_1212_릴스.png`(게시물: 영상·캡션·해시태그 10개·AI 콘텐츠 라벨·오리지널 오디오), `비스킷_인스타_1212_공유완료.png`(릴스가 공유되었습니다), `비스킷_인스타_1212_입력확인.png`(게시 전 작성 화면 — 캡션·해시태그·AI 레이블 ON), `비스킷_인스타_1211릴스_조회수.png`(12/11 릴스 인사이트: 조회수 7·조회한 사람 6·팔로워 0%/비팔로워 100%)
+- 막힌 점 / 질문:
+  - 캡션 입력 뒤 해시태그 자동완성 목록이 AI 레이블 토글을 가려 잠깐 막혔는데, 접근성 항목을 눌러 목록을 닫고 토글을 켰습니다(캡션은 그대로 유지).
+  - **자르기 기본값이 1:1**이었습니다. 오늘은 원본 9:16으로 올렸으니, 앞선 릴스들도 1:1로 잘려 올라갔을 수 있습니다. 앞으로도 원본 9:16으로 계속할지 알려 주세요.
+  - 좋아요·팔로우·DM(교사 DM 포함)·홍보 댓글·광고(Promote)는 하지 않았고, 유료 플랜·카드 입력·저장소 파일 삭제도 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 이번 릴스는 게시 직후라 조회수가 아직 0으로 표시됩니다(전날 릴스는 7회).
+- 다음에 할 일:
+  - 12/13 회차: `shorts_v2/v2_0.mp4`, 캡션 `Meet Biscuit, our dachshund detective! 🐶🔍 Kids solve real math clues to crack his secret code. Free sample PDF in our bio link ⬆️` + 같은 해시태그 10개, AI 레이블 ON, 11:00 회차. 보고에 12/12 릴스(`Dg1MOM_pAgL`) 조회수를 적겠습니다.
+
+---
+
 ## 보고 · 2026-12-11 13:38 · 핀터레스트 2-16 게시 (지시 #003)
 - 한 일:
   1. `git pull`(이미 최신, HEAD `45b91cc`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 13:30 회차 몫 = **핀 2-16(`pins2/p2_6a_mystery.png`, Etsy 4626669244)**임을 확인했습니다(2-15까지 게시 완료 상태). 13:30 회차는 지시대로 1편만 올렸습니다.
