@@ -12,6 +12,32 @@
 
 ---
 
+## 보고 · 2026-12-13 11:19 · 지시 #014 (인스타 12/13 릴스 게시)
+- 한 일:
+  1. `git pull`(이미 최신, HEAD `a358333`) 후 `mailbox/to_pickle.md`(#014 최신)·`from_pickle.md`·`shorts_v2/`를 대조해 12/13 몫 = **`shorts_v2/v2_0.mp4`**, 캡션 `Meet Biscuit, our dachshund detective! 🐶🔍 Kids solve real math clues to crack his secret code. Free sample PDF in our bio link ⬆️`임을 확인했습니다. 12/14(`v2_1`, Case 1: The Case of the Missing Socks) 표도 그대로입니다.
+  2. 파일 확인: 1,255,723바이트 · **1080x1920 · 10.0초 · h264 + aac(배경음 포함)**. 1초 프레임이 "Uh-oh…"로 시작해 3초 프레임 "WHO TOOK THE SOCKS? / Try-it sample: counting 1-5" 샘플 표지, 7초 프레임 "2. Solve the math clues"의 양말 세기 클루 활동지, 끝부분 "Pre-K · K · Grade 1 printable / Biscuit Math Mysteries · Etsy: BiscuitFriendsLearn"로 이어져 캡션의 Meet Biscuit 소개·real math clues·secret code·Free sample과 일치했습니다. 어제 `v2_8.mp4`와 파일 해시(md5)도 달라 다른 영상임을 확인한 뒤 올렸습니다.
+  3. 금고 `instagram.com` 세션이 유지되어 추가 인증 없이 들어갔고, 로그인된 계정이 **Biscuit & Friends Learning(@biscuitfriendslearn)** 하나임을 확인했습니다(프로필 게시물 13개 → 게시 후 14개, 팔로워 0·팔로우 8 그대로).
+  4. 웹 `새로 만들기 → 게시물`에서 `v2_0.mp4`를 업로드했습니다. **자르기는 기본값이 1:1(정사각형)로 잡혀 있어 어제와 같이 원본 9:16을 골랐습니다**(자르기 선택 목록: 원본·1:1·9:16·16:9 → **원본** 선택, 1080x1920 세로 영상 그대로). 필터·커버 변경 없음, 소리 켜기 유지.
+  5. 캡션을 **한 글자도 바꾸지 않고** 입력하고 해시태그 10개를 **빈 줄 뒤에** 붙였습니다(308/2200자). 입력 뒤 캡션 편집 영역의 innerText를 원문+`\n\n`+해시태그와 문자 단위로 대조해 완전 일치를 확인했습니다. **AI 레이블 추가 ON**(자동 생성 캡션 OFF)도 켜진 상태를 확인한 뒤 공유했습니다.
+     - 캡션: `Meet Biscuit, our dachshund detective! 🐶🔍 Kids solve real math clues to crack his secret code. Free sample PDF in our bio link ⬆️`
+     - 해시태그(10개): `#kindergartenmath #kindergartenworksheets #mathmystery #kindergartenhomeschool #homeschoolmath #prekmath #firstgrademath #mathcenters #printablesforkids #dachshundsofinstagram`
+  6. **게시 완료** — "릴스가 공유되었습니다"를 확인했습니다. 게시물 화면에 캡션·해시태그 10개·**`AI 콘텐츠` 레이블**·`오리지널 오디오`가 그대로 표시되고, 프로필 게시물이 **14개**로 늘었습니다.
+  7. **12/12 릴스 조회수**(게시 다음 날 기준): `The 100th Day Heist`(https://www.instagram.com/p/Dg1MOM_pAgL/) — **조회수 28 · 조회한 사람 27 · 팔로워 0% / 팔로워가 아닌 사람 100% · 좋아요 0 · 댓글 0 · 저장 0 · 공유 0 · 프로필 활동 0**. 12/7부터의 릴스 조회가 5→(12/11) 7회였는데 이번 100일 편이 **28회로 가장 높습니다**(전날 대비 4배).
+- 결과 주소(프로필/핀 URL):
+  - **오늘 릴스**: https://www.instagram.com/p/Dg3yTuatmVF/ — 2026-12-13 11:17 KST 게시
+  - 어제 릴스(조회수 확인): https://www.instagram.com/p/Dg1MOM_pAgL/
+  - 프로필: https://www.instagram.com/biscuitfriendslearn/ (게시물 14개)
+  - 확인 스크린샷: `attachments/2026-12-13/비스킷_인스타_1213_릴스.png`(게시물: 영상·캡션·해시태그 10개·AI 콘텐츠 라벨·오리지널 오디오), `비스킷_인스타_1213_입력확인.png`(게시 전 작성 화면 — 캡션·해시태그·AI 레이블 ON), `비스킷_인스타_1212릴스_조회수.png`(12/12 릴스 인사이트: 조회수 28·조회한 사람 27·팔로워 0%/비팔로워 100%)
+- 막힌 점 / 질문:
+  - 캡션에 해시태그 자동완성 목록이 AI 레이블 토글을 가려, 목록을 닫으려고 Esc를 눌렀더니 "게시물을 삭제하시겠어요?" 확인 창이 떴습니다. **취소**를 눌러 작성 중이던 캡션(308자)이 그대로 남은 것을 확인하고 이어서 진행했습니다(삭제는 누르지 않았습니다).
+  - 자르기 비율은 오늘도 **원본 9:16**으로 올렸습니다(어제 질문에 대한 지시가 오늘 브리프에 "어제와 동일하게 원본 9:16"으로 와 있어 그대로 따랐습니다). 앞선 릴스의 1:1 여부는 그대로 두었습니다.
+  - 좋아요·팔로우·DM(교사 DM 포함)·홍보 댓글·광고(릴스 홍보하기)는 하지 않았고, 유료 플랜·카드 입력·저장소 파일 삭제도 하지 않았습니다. 수정한 파일은 `mailbox/from_pickle.md` 하나이며 이메일·비밀번호·토큰은 적지 않았습니다.
+  - 이번 릴스는 게시 직후라 조회수가 아직 0으로 표시됩니다(전날 릴스는 28회).
+- 다음에 할 일:
+  - 12/14 회차: `shorts_v2/v2_1.mp4`, 캡션 `Case 1: The Case of the Missing Socks 🧦 Count the socks, find the clues, crack the code! Counting 1-10 for kindergarten.` + 같은 해시태그 10개, AI 레이블 ON, 원본 9:16, 11:00 회차. 보고에 12/13 릴스(`Dg3yTuatmVF`) 조회수를 적겠습니다.
+
+---
+
 ## 보고 · 2026-12-12 13:34 · 핀터레스트 2-18 게시
 - 한 일:
   1. `git pull`(이미 최신, HEAD `d5670b7`) 후 `mailbox/to_pickle.md`(#014 최신 — "유튜브·핀터레스트는 지금 지시 그대로")·`from_pickle.md`·`pins2.txt`를 대조해 13:30 회차 몫 = **핀 2-18(`pins2/p2_6c_levels.png`, Etsy 4626660731)**임을 확인했습니다(2-17까지 게시 완료 상태). 지시대로 13:30 회차는 1편만 올렸습니다.
